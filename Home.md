@@ -1,6 +1,6 @@
-# 🗺️ Tourist Event Finder - Project Wiki
+# 🗺️ Doday - Project Wiki
 
-Welcome to the official Wiki for the **Tourist Event Finder** project! This repository contains the source code, documentation, and progress reports for our Integrator Project course.
+Welcome to the official Wiki for the **Doday** project! This repository contains the source code, documentation, and progress reports for our Integrator Project course.
 
 ---
 
@@ -10,7 +10,7 @@ Welcome to the official Wiki for the **Tourist Event Finder** project! This repo
 > "Tourists lose time and experiences by not knowing about local events near their accommodation during their stay."
 
 **Description:**
-**Tourist Event Finder** is a web/mobile platform designed to connect travelers with local culture. By entering their travel dates and lodging location (or using GPS), tourists can discover real-time nearby events (concerts, festivals, fairs, gastronomy, and cultural activities) displayed on an interactive map.
+**Doday** is a web/mobile platform designed to connect travelers with local culture. By entering their travel dates and lodging location (or using GPS), tourists can discover real-time nearby events (concerts, festivals, fairs, gastronomy, and cultural activities) displayed on an interactive map.
 
 ---
 
@@ -35,14 +35,14 @@ Welcome to the official Wiki for the **Tourist Event Finder** project! This repo
 
 ---
 
-## 🛠️ Architecture & Tech Stack *(Draft)*
+## 🛠️ Architecture & Tech Stack
 
-* **Frontend:** React / React Native (or HTML/CSS/JS)
-* **Backend:** Node.js / Express (or Python/FastAPI)
-* **Database:** PostgreSQL + PostGIS (Geospatial extension)
-* **External APIs:**
-  * Maps & Geocoding: Google Maps API / Mapbox
-  * Events Data: Eventbrite API / Ticketmaster API (If we manage to scale it up)
+* **Backend & Web Framework:** Python & Django (MTV Architecture)
+* **Frontend:** Django Templates (HTML5, CSS3, JavaScript / Tailwind CSS)
+* **Database:** PostgreSQL + PostGIS (Geospatial extension for location queries)
+* **External APIs & Tools:**
+  * Maps & Geocoding: Mapbox API / Leaflet.js (OpenStreetMap)
+  * Event Data / Integrations: Internal B2B Event Management Portal (Custom Django Admin / Forms)
 
 ---
 
