@@ -4,7 +4,7 @@
 |---|---|---|---|
 | **Samuel Aguilar** | | | |
 | **Sebastian Martinez** | | | |
-| **Juan Felipe Martinez** | | | |
+| **Juan Felipe Martinez** | Updated requirements structure, assigned MoSCoW priorities to the backlog, created assigned issues, and set up initial GitHub Wiki pages. | Learning Markdown syntax and proper backlog requirement formatting presented an initial learning curve, but was resolved through team collaboration. | Start working on the two assigned requirements/issues and continue refining project documentation on the Wiki. |
 
 # Weekly Report 3 (28/07 - 04/08)
 
