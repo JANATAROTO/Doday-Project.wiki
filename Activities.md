@@ -10,7 +10,10 @@
 
 ## 2 Product Vision Board
 
-![Product Vision Board](URL_DE_LA_IMAGEN_AQUI)
+![Product Vision Board]
+<img width="1215" height="821" alt="Captura de pantalla 2026-07-27 165326" src="https://github.com/user-attachments/assets/cfc96be9-7643-45c9-be34-e830c13c7ad8" />
+
+
 
 ## 3 Requirements Prioritisation (MoSCoW)
 
