@@ -16,7 +16,7 @@
 
 - [3 Requirements Prioritisation (MoSCoW)](3-Requirements-Prioritisation-MoSCoW)
 
-## Must Have
+# Must Have
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-01 | Retrieve and display exact event location via Google Maps | Must |
@@ -27,7 +27,7 @@
 | REQ-06 | Organizers can delete their own events | Must |
 | REQ-07 | App must be easy to use | Must |
 
-## Should Have
+# Should Have
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-08 | Save favorite events to view later | Should |
@@ -38,7 +38,7 @@
 | REQ-13 | Share events via link or social media | Should |
 | REQ-14 | Clean and simple design | Should |
 
-## Could Have
+# Could Have
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-15 | Sync with calendar apps | Could |
@@ -46,7 +46,7 @@
 | REQ-17 | Compatibility with computers and mobile phones | Could |
 | REQ-18 | View saved, booked, and past events in saved items section | Could |
 
-## Won't Have (this time)
+# Won't Have (this time)
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-19 | Book tickets within the app | Won't |
