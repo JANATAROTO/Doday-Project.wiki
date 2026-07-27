@@ -11,6 +11,7 @@
 
 - [2 Product Vision Board](2-Product-Vision-Board)
 
+<img width="1215" height="821" alt="Captura de pantalla 2026-07-27 165326" src="https://github.com/user-attachments/assets/63a40225-a677-44cc-9eb0-c21a1e4c91f0" />
 
 
 - [3 Requirements Prioritisation (MoSCoW)](3-Requirements-Prioritisation-MoSCoW)
