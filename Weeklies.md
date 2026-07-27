@@ -16,7 +16,7 @@
 
 # Weekly Report 4 (12/08 - 18/08)
 
-| Integrante | What work did you complete last week? (28/07 - 04/08) | Are you facing any problem or issues? (28/07 - 04/08) | What have you planned for this week? (12/08 - 18/08) |
+| Integrante | What work did you complete last week? (12/08 - 18/08) | Are you facing any problem or issues? (12/08 - 18/08) | What have you planned for this week?  |
 |---|---|---|---|
 | **Samuel Aguilar** | | | |
 | **Sebastian Martinez** | | | |
