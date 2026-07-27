@@ -4,9 +4,9 @@
 
 | Name | GitHub Username | Role |
 |---|---|---|
-| Samuel Aguilar | @username | |
-| Sebastian Martinez | @username | |
-| Juan Felipe Martinez | @username | |
+| Samuel Aguilar | @JANATAROTO |Scrum Master|
+| Sebastian Martinez | @tinez2232 |Developer |
+| Juan Felipe Martinez | @jfelipem2 |Developer |
 
 ## 2 Product Vision Board
 
