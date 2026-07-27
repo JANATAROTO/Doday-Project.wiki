@@ -18,9 +18,9 @@ Welcome to the official Wiki for the **Tourist Event Finder** project! This repo
 
 | Name | Role | Responsibilities |
 | :--- | :--- | :--- |
-| **[Samuel Aguilar Villada]** | Scrum Master / Backend Dev | Agile management, API integration, database design |
-| **[Sebastian Martinez Maya]** | Frontend Developer | UI/UX implementation, interactive maps, responsive design |
-| **[Juan Felipe Martinez]** | Full-Stack Developer | Business logic, location filtering, server management |
+| **Samuel Aguilar Villada** | Scrum Master / Backend Dev | Agile management, API integration, database design |
+| **Sebastian Martinez Maya** | Frontend Developer | UI/UX implementation, interactive maps, responsive design |
+| **Juan Felipe Martinez** | Full-Stack Developer | Business logic, location filtering, server management |
 
 
 ---
@@ -55,6 +55,6 @@ Welcome to the official Wiki for the **Tourist Event Finder** project! This repo
 
 ## 🔗 Useful Links
 
-* 🎨 [Miro Board - Product Vision Board](https://miro.com/)
-* 📄 [Google Docs - Shared Documentation](https://docs.google.com/)
+* 🎨 [Miro Board - Product Vision Board](https://miro.com/app/board/uXjVH5kK3es=/)
+* 📄 [Google Docs - Shared Documentation](https://eafit.sharepoint.com/:x:/s/DepartamentoInformticaySistemas/IQDksxaZhCDFRKtk-Ii6DcLIASHjyMNOuN-YN37FMiyrvhQ?e=Zx0WDb)
 * 📊 [Weekly Progress Reports](./)
