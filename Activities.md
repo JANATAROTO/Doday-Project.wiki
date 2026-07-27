@@ -13,7 +13,7 @@
 
 
 
-- [3 Requirements Prioritisation (MoSCoW)](3-Requirements-Prioritisation-MoSCoW)# 3. Requirements Prioritisation (MoSCoW)
+- [3 Requirements Prioritisation (MoSCoW)](3-Requirements-Prioritisation-MoSCoW)
 
 ## Must Have
 | Requirement ID | Characteristics | Priority |
@@ -54,7 +54,7 @@
 | REQ-22 | Cancel a booked reservation | Won't |
 
 
-- [4 Requirements Specification (Using template)](4-Requirements-Specification-Using-template)# 4. Requirements Specification (Using template)
+- [4 Requirements Specification (Using template)](4-Requirements-Specification-Using-template)
 
 ## Must Have
 | Requirement ID | Requirement | Priority |
