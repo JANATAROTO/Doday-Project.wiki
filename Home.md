@@ -20,7 +20,7 @@ Welcome to the official Wiki for the **Doday** project! This repository contains
 | :--- | :--- | :--- |
 | **Samuel Aguilar Villada** | Scrum Master / Backend Dev | Agile management, API integration, database design |
 | **Sebastian Martinez Maya** | Frontend Developer | UI/UX implementation, interactive maps, responsive design |
-| **Juan Felipe Martinez** | Full-Stack Developer | Business logic, location filtering, server management |
+| **Juan Felipe Martinez De La Ossa** | Full-Stack Developer | Business logic, location filtering, server management |
 
 
 ---
