@@ -1,23 +1,21 @@
 # Activities
 
-#Working Team
-- [1 Working Team](1-Working-Team)
+## 1 Working Team
 
 | Name | GitHub Username | Role |
 |---|---|---|
-| Samuel Aguilar | @JANATAROTO |Scrum Master |
-| Sebastian Martinez | @tinez2232 |Developer |
-| Juan Felipe Martinez | @jfelipem2 |Developer |
+| Samuel Aguilar | @username | |
+| Sebastian Martinez | @username | |
+| Juan Felipe Martinez | @username | |
 
-#Product Vision Board
-- [2 Product Vision Board](2-Product-Vision-Board)
+## 2 Product Vision Board
 
-<img width="1215" height="821" alt="Captura de pantalla 2026-07-27 165326" src="https://github.com/user-attachments/assets/63a40225-a677-44cc-9eb0-c21a1e4c91f0" />
+![Product Vision Board](URL_DE_LA_IMAGEN_AQUI)
 
+## 3 Requirements Prioritisation (MoSCoW)
 
-- [3 Requirements Prioritisation (MoSCoW)](3-Requirements-Prioritisation-MoSCoW)
+### Must Have
 
-Must Have
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-01 | Retrieve and display exact event location via Google Maps | Must |
@@ -28,7 +26,8 @@ Must Have
 | REQ-06 | Organizers can delete their own events | Must |
 | REQ-07 | App must be easy to use | Must |
 
-# Should Have
+### Should Have
+
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-08 | Save favorite events to view later | Should |
@@ -39,7 +38,8 @@ Must Have
 | REQ-13 | Share events via link or social media | Should |
 | REQ-14 | Clean and simple design | Should |
 
-# Could Have
+### Could Have
+
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-15 | Sync with calendar apps | Could |
@@ -47,7 +47,8 @@ Must Have
 | REQ-17 | Compatibility with computers and mobile phones | Could |
 | REQ-18 | View saved, booked, and past events in saved items section | Could |
 
-# Won't Have (this time)
+### Won't Have (this time)
+
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
 | REQ-19 | Book tickets within the app | Won't |
@@ -55,10 +56,10 @@ Must Have
 | REQ-21 | Generate QR code for reservation | Won't |
 | REQ-22 | Cancel a booked reservation | Won't |
 
+## 4 Requirements Specification (Using template)
 
-- [4 Requirements Specification (Using template)](4-Requirements-Specification-Using-template)
+### Must Have
 
-## Must Have
 | Requirement ID | Requirement | Priority |
 |---|---|---|
 | REQ-01 | The system shall retrieve and display the exact location of each event using Google Maps. | Must |
@@ -69,7 +70,8 @@ Must Have
 | REQ-06 | The system shall allow organizers to delete their own events. | Must |
 | REQ-07 | The system shall be easy to use. | Must |
 
-## Should Have
+### Should Have
+
 | Requirement ID | Requirement | Priority |
 |---|---|---|
 | REQ-08 | The system shall allow users to save their favorite events to view later. | Should |
@@ -80,7 +82,8 @@ Must Have
 | REQ-13 | The system shall allow users to share events via link or social media. | Should |
 | REQ-14 | The system shall have a clean and simple design. | Should |
 
-## Could Have
+### Could Have
+
 | Requirement ID | Requirement | Priority |
 |---|---|---|
 | REQ-15 | The system shall allow users to sync events with calendar apps. | Could |
@@ -88,7 +91,8 @@ Must Have
 | REQ-17 | The system shall be compatible with both computers and mobile phones. | Could |
 | REQ-18 | The system shall allow users to view their saved, booked, and past events within a saved items section. | Could |
 
-## Won't Have (this time)
+### Won't Have (this time)
+
 | Requirement ID | Requirement | Priority |
 |---|---|---|
 | REQ-19 | The system shall allow users to book tickets for events. | Won't |
