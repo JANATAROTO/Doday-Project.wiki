@@ -11,7 +11,7 @@
 | Integrante | What work did you complete last week? (28/07 - 04/08) | Are you facing any problem or issues? (28/07 - 04/08) | What have you planned for this week? (05/08 - 11/08) |
 |---|---|---|---|
 | **Samuel Aguilar** | | | |
-| **Sebastian Martinez** | | | |
+| **Sebastian Martinez** |we start implementing the landing page with the RF1 AND RF2, because we see them to be verry important.| we have problems implementinf the api of google maps but it was solved in time | We will proceed with the remaining requirements selected for this sprint. |
 | **Juan Felipe Martinez** | | | |
 
 # Weekly Report 4 (12/08 - 18/08)
