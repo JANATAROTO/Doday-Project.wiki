@@ -1,4 +1,4 @@
-:eyes: # Deliverable 1: Project definition and software requeriments specification 
+# :eyes: Deliverable 1: Project definition and software requeriments specification 
 
 # 1. Introduction
 
