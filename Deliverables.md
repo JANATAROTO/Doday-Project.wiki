@@ -61,7 +61,7 @@ The operational limitations of DODAY include:
 | REQ-13 | External API Synchronization | The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite). |
 
 ---
-
+### Complete List of 27 Functional Requirements (MoSCoW Framework)
 ### Must Have
 
 | Requirement ID | Requirement | Priority |
