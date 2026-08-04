@@ -27,7 +27,7 @@
 | REQ-04 | Organizers can create their own events | Must |
 | REQ-05 | Organizers can edit their own events | Must |
 | REQ-06 | Organizers can delete their own events | Must |
-| REQ-07 | App must be easy to use | NF |
+| NF-REQ-07 | App must be easy to use | NF |
 
 ### Should Have
 
@@ -39,7 +39,7 @@
 | REQ-11 | Admin panel to moderate published events | Should |
 | REQ-12 | Create account using email | Should |
 | REQ-13 | Share events via link or social media | Should |
-| REQ-14 | Clean and simple design | NF |
+| NF-REQ-14 | Clean and simple design | NF |
 
 ### Could Have
 
