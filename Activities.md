@@ -65,40 +65,40 @@
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-01 | The system shall retrieve and display the exact location of each event using Google Maps. | Must |
-| REQ-02 | The system shall display important information about events. | Must |
-| REQ-03 | The system shall show different routes to get to events. | Must |
-| REQ-04 | The system shall allow organizers to create their own events. | Must |
-| REQ-05 | The system shall allow organizers to edit their own events. | Must |
-| REQ-06 | The system shall allow organizers to delete their own events. | Must |
-| REQ-07 | The system shall be easy to use. | Must |
+| REQ-01 | The system must retrieve each event's exact location using Google Maps. | Must |
+| REQ-02 | The system must display key information about events. | Must |
+| REQ-03 | The system must show route options to reach events. | Must |
+| REQ-04 | The system must enable event creation by organizers. | Must |
+| REQ-05 | The system must enable event editing by organizers. | Must |
+| REQ-06 | The system must enable event deletion by organizers. | Must |
+| REQ-07 | The system must provide an easy-to-use interface. | Must |
 
 ### Should Have
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-08 | The system shall allow users to save their favorite events to view later. | Should |
-| REQ-09 | The system shall provide mood/interest-based event filters. | Should |
-| REQ-10 | The system shall notify users of upcoming events. | Should |
-| REQ-11 | The system shall provide an admin panel to moderate published events. | Should |
-| REQ-12 | The system shall allow users to create an account using an email. | Should |
-| REQ-13 | The system shall allow users to share events via link or social media. | Should |
-| REQ-14 | The system shall have a clean and simple design. | Should |
+| REQ-08 | The system should save users' favorite events for later viewing. | Should |
+| REQ-09 | The system should filter events based on user interests or mood. | Should |
+| REQ-10 | The system should notify users of upcoming events. | Should |
+| REQ-11 | The system should provide an admin panel for event moderation. | Should |
+| REQ-12 | The system should register user accounts via email. | Should |
+| REQ-13 | The system should support event sharing via link or social media. | Should |
+| REQ-14 | The system should feature a clean and simple design. | Should |
 
 ### Could Have
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-15 | The system shall allow users to sync events with calendar apps. | Could |
-| REQ-16 | The system shall offer an offline mode with downloadable maps. | Could |
-| REQ-17 | The system shall be compatible with both computers and mobile phones. | Could |
-| REQ-18 | The system shall allow users to view their saved, booked, and past events within a saved items section. | Could |
+| REQ-15 | The system could sync events with calendar apps. | Could |
+| REQ-16 | The system could offer an offline mode with downloadable maps. | Could |
+| REQ-17 | The system could run on both computers and mobile phones. | Could |
+| REQ-18 | The system could display saved, booked, and past events in a dedicated section. | Could |
 
 ### Won't Have (this time)
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-19 | The system shall allow users to book tickets for events. | Won't |
-| REQ-20 | The system shall provide priority discounts for users. | Won't |
-| REQ-21 | The system shall generate a QR code for event reservations. | Won't |
-| REQ-22 | The system shall allow users to cancel a booked reservation. | Won't |
+| REQ-19 | The system won't support ticket booking for events. | Won't |
+| REQ-20 | The system won't offer priority discounts to users. | Won't |
+| REQ-21 | The system won't generate QR codes for reservations. | Won't |
+| REQ-22 | The system won't support reservation cancellation. | Won't |n't |
