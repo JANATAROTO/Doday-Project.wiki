@@ -1,7 +1,10 @@
+# Deliverable 1: Project definition and software requeriments specification 
+
 # 1. Introduction
 
 ## 1.1 Product Perspective
-DODAY is an independent web and mobile-responsive system designed for real-time, hyperlocal discovery of cultural, entertainment, and local events for travelers. While functioning autonomously, the system integrates with external third-party services and APIs to populate its event catalog and render dynamic interactive maps.
+DODAY is an independent web designed for real-time, hyperlocal discovery of cultural, entertainment, and local events for travelers and 
+residents. While functioning autonomously, the system integrates with external third-party services and APIs to populate its event catalog and render dynamic interactive maps.
 
 ### System & Interface Constraints:
 * **a) System Interfaces:** Compatible with modern desktop and mobile web browsers (Google Chrome, Mozilla Firefox, Apple Safari, Microsoft Edge) through a Responsive Web Design (RWD) framework.
