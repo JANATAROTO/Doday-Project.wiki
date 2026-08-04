@@ -59,39 +59,49 @@ The operational limitations of DODAY include:
 
 ---
 
-### Complete List of 27 Functional Requirements (MoSCoW Framework)
+### Must Have
 
-#### 🔴 MUST HAVE (Essential Core Requirements for MVP)
-* **[REQ-01] [Accommodation Location Input]:** The system MUST capture the user's accommodation address or geographical location on the interactive map.
-* **[REQ-02] [Date Range Selection]:** The system MUST filter events based on user-specified check-in and check-out stay dates.
-* **[REQ-03] [Category Filtering]:** The system MUST filter events according to user-selected cultural and leisure categories.
-* **[REQ-04] [Search Radius Selector]:** The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation.
-* **[REQ-05] [Interactive Map Visualization]:** The system MUST render an interactive web map displaying markers for all filtered events.
-* **[REQ-06] [Map Marker Interaction]:** The system MUST allow users to interact with map markers to view quick event summary pop-ups.
-* **[REQ-07] [Event Preview Card]:** The system MUST display a preview summary card (title, date, category, distance) when a map marker is selected.
-* **[REQ-08] [Event Proximity Sorting]:** The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date.
-* **[REQ-09] [Detailed Event View]:** The system MUST present complete event details, including venue, schedule, price, full description, and organizer info.
-* **[REQ-10] [External Navigation Link]:** The system MUST provide a direct link to open event coordinates in external web mapping tools.
-* **[REQ-13] [External API Synchronization]:** The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite).
-* **[REQ-21] [External Ticketing Link]:** The system MUST display direct web links to official external ticketing platforms for purchasing admission.
+| Requirement ID | Requirement | Priority |
+|---|---|---|
+| REQ-01 | The system must capture the user's accommodation location on the map. | Must |
+| REQ-02 | The system must filter events by check-in and check-out dates. | Must |
+| REQ-03 | The system must filter events by category. | Must |
+| REQ-04 | The system must filter events within a user-defined radius. | Must |
+| REQ-05 | The system must render an interactive map displaying event markers. | Must |
+| REQ-06 | The system must enable marker interaction to show event summary pop-ups. | Must |
+| REQ-07 | The system must display a preview card for the selected marker. | Must |
+| REQ-08 | The system must sort the event list by proximity. | Must |
+| REQ-09 | The system must present complete event details. | Must |
+| REQ-10 | The system must provide a direct link to external navigation tools. | Must |
+| REQ-13 | The system must sync event data from external APIs. | Must |
+| REQ-21 | The system must display direct links to external ticketing platforms. | Must |
 
-#### 🟡 SHOULD HAVE (Important Requirements for Complete User Experience)
-* **[REQ-11] [Event Bookmarking]:** The system MUST allow users to save events into a temporary session-based favorites list.
-* **[REQ-12] [Saved Favorites Section]:** The system MUST provide a dedicated interface panel to view and manage saved favorite events.
-* **[REQ-15] [Event URL Sharing]:** The system MUST enable users to copy direct web URLs of specific event detail pages to the clipboard.
-* **[REQ-16] [Keyword Event Search]:** The system MUST allow users to search events using text keywords matched against titles and descriptions.
-* **[REQ-18] [Filter Reset Control]:** The system MUST provide a single control action to clear all applied search filters and restore default parameters.
-* **[REQ-19] [Transit Distance & Duration Calculation]:** The system MUST calculate and display estimated transit distance and walking/driving duration from accommodation to event.
-* **[REQ-25] [Geographical Boundary Validation]:** The system MUST validate that input accommodation addresses fall within supported city service boundaries.
+### Should Have
 
-#### 🟢 COULD HAVE (Desirable Features & Enhancements)
-* **[REQ-14] [Administrative Event Creation]:** The system MUST provide an administrative web interface to manually create custom local events.
-* **[REQ-17] [Free Admission Filter]:** The system MUST allow filtering events to display exclusively free-entry activities.
-* **[REQ-20] [Administrative Event Management]:** The system MUST allow administrators to edit or delete existing events from the system database.
-* **[REQ-22] [Real-Time Event Badges]:** The system MUST display visual badge indicators for real-time status such as "Happening Today" or "Free Entry".
-* **[REQ-23] [Community Event Submission]:** The system MUST provide a public web form allowing local cultural managers to submit event proposals.
-* **[REQ-24] [Admin Submission Moderation]:** The system MUST provide administrative workflows to approve or reject community-submitted events.
-* **[REQ-27] [Layout View Switcher]:** The system MUST allow users to toggle UI layout modes between a split map/list view and a full-screen map view.
+| Requirement ID | Requirement | Priority |
+|---|---|---|
+| REQ-11 | The system should save events to a session-based favorites list. | Should |
+| REQ-12 | The system should provide a panel to manage saved favorite events. | Should |
+| REQ-15 | The system should share event URLs via clipboard. | Should |
+| REQ-16 | The system should search events by keyword. | Should |
+| REQ-18 | The system should clear all applied search filters. | Should |
+| REQ-19 | The system should calculate transit distance and duration to events. | Should |
+| REQ-25 | The system should validate accommodation addresses within service boundaries. | Should |
 
-#### ⚪ WON'T HAVE (Out of Scope for Release 1.0)
-* **[REQ-26] [Calendar File Export]:** The system MUST NOT require `.ics` calendar file exports in Release 1.0; this feature is deferred for future releases.
+### Could Have
+
+| Requirement ID | Requirement | Priority |
+|---|---|---|
+| REQ-14 | The system could provide an admin interface to create events. | Could |
+| REQ-17 | The system could filter free-admission events. | Could |
+| REQ-20 | The system could manage existing events through edit or delete actions. | Could |
+| REQ-22 | The system could display real-time status badges for events. | Could |
+| REQ-23 | The system could provide a form for community event submissions. | Could |
+| REQ-24 | The system could moderate community-submitted events. | Could |
+| REQ-27 | The system could switch between split map/list and full-screen map views. | Could |
+
+### Won't Have (this time)
+
+| Requirement ID | Requirement | Priority |
+|---|---|---|
+| REQ-26 | The system won't support calendar file (.ics) exports in Release 1.0. | Won't |
