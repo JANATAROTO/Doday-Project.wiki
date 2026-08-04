@@ -71,37 +71,37 @@
 | REQ-04 | The system must provide the organizers with the ability to create events. | Must |
 | REQ-05 | The system must provide the organizers with the ability to editing events. | Must |
 | REQ-06 | The system must provide the organizers with the ability to delete events. | Must |
-| N-REQ-07 | The system must provide an easy-to-use interface. | NF |
+| NF-REQ-07 | The system must provide an easy-to-use interface. | NF |
 
 ### Should Have
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-08 | The system should save users' favorite events for later viewing. | Should |
-| REQ-09 | The system should filter events based on user interests or mood. | Should |
+| REQ-08 | The system should provide the users with the ability to save their favorite events for later viewing. | Should |
+| REQ-09 | The system should provide the uers with the ability to filter events based on user interests or mood. | Should |
 | REQ-10 | The system should notify users of upcoming events. | Should |
-| REQ-11 | The system should provide an admin panel for event moderation. | Should |
-| REQ-12 | The system should register user accounts via email. | Should |
-| REQ-13 | The system should support event sharing via link or social media. | Should |
-| REQ-14 | The system should feature a clean and simple design. | NF |
+| REQ-11 | The system should provide admisn with the ability to use a panel for event moderation. | Should |
+| REQ-12 | The system should provide users with the ability to register accounts via email. | Should |
+| REQ-13 | The system should be able to share events towards social media via link. | Should |
+| NF-REQ-14 | The system should feature a clean and simple design. | NF |
 
 ### Could Have
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-15 | The system could sync events with calendar apps. | Could |
+| REQ-15 | The system could be able to sync events towards the calendar apps. | Could |
 | REQ-16 | The system could offer an offline mode with downloadable maps. | Could |
 | REQ-17 | The system could run on both computers and mobile phones. | Could |
-| REQ-18 | The system could display saved, booked, and past events in a dedicated section. | Could |
+| REQ-18 | The system could provide the user with the ability to display saved, and past events in a dedicated section. | Could |
 
 ### Won't Have (this time)
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-19 | The system won't support ticket booking for events. | Won't |
-| REQ-20 | The system won't offer priority discounts to users. | Won't |
-| REQ-21 | The system won't generate QR codes for reservations. | Won't |
-| REQ-22 | The system won't support reservation cancellation. | Won't |n't |
+| REQ-19 | The system won't provide the user with the ability to booking tickets for events. | Won't |
+| REQ-20 | The system won't provide the user with priority discounts to users. | Won't |
+| REQ-21 | The system won't provide the user with the ability togenerate QR codes for reservations. | Won't |
+| REQ-22 | The system won't provide the user with the ability to support reservation cancellation. | Won't |n't |
 
 
 # 🎙️ Pitch de Presentación - Doday
