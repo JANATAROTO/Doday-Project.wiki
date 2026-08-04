@@ -66,12 +66,12 @@
 | Requirement ID | Requirement | Priority |
 |---|---|---|
 | REQ-01 | The system must retrieve each event's exact location using Google Maps. | Must |
-| REQ-02 | The system must display key information about events. | Must |
-| REQ-03 | The system must show route options to reach events. | Must |
-| REQ-04 | The system must enable event creation by organizers. | Must |
-| REQ-05 | The system must enable event editing by organizers. | Must |
-| REQ-06 | The system must enable event deletion by organizers. | Must |
-| REQ-07 | The system must provide an easy-to-use interface. | NF |
+| REQ-02 | The system must display key information (about the event,when,where, it's free or paid) about events. | Must |
+| REQ-03 | The system must provide the user with the ability to vew route options to reach events. | Must |
+| REQ-04 | The system must provide the organizers with the ability to create events. | Must |
+| REQ-05 | The system must provide the organizers with the ability to editing events. | Must |
+| REQ-06 | The system must provide the organizers with the ability to delete events. | Must |
+| N-REQ-07 | The system must provide an easy-to-use interface. | NF |
 
 ### Should Have
 
