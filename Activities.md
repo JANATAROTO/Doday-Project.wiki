@@ -27,7 +27,7 @@
 | REQ-04 | Organizers can create their own events | Must |
 | REQ-05 | Organizers can edit their own events | Must |
 | REQ-06 | Organizers can delete their own events | Must |
-| REQ-07 | App must be easy to use | Must |
+| REQ-07 | App must be easy to use | NF |
 
 ### Should Have
 
@@ -39,7 +39,7 @@
 | REQ-11 | Admin panel to moderate published events | Should |
 | REQ-12 | Create account using email | Should |
 | REQ-13 | Share events via link or social media | Should |
-| REQ-14 | Clean and simple design | Should |
+| REQ-14 | Clean and simple design | NF |
 
 ### Could Have
 
@@ -71,7 +71,7 @@
 | REQ-04 | The system must enable event creation by organizers. | Must |
 | REQ-05 | The system must enable event editing by organizers. | Must |
 | REQ-06 | The system must enable event deletion by organizers. | Must |
-| REQ-07 | The system must provide an easy-to-use interface. | Must |
+| REQ-07 | The system must provide an easy-to-use interface. | NF |
 
 ### Should Have
 
@@ -83,7 +83,7 @@
 | REQ-11 | The system should provide an admin panel for event moderation. | Should |
 | REQ-12 | The system should register user accounts via email. | Should |
 | REQ-13 | The system should support event sharing via link or social media. | Should |
-| REQ-14 | The system should feature a clean and simple design. | Should |
+| REQ-14 | The system should feature a clean and simple design. | NF |
 
 ### Could Have
 
