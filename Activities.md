@@ -65,7 +65,7 @@
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-01 | The system must retrieve each event's exact location using Google Maps. | Must |
+| REQ-01 | The system must show each event's exact location using Google Maps. | Must |
 | REQ-02 | The system must display key information (about the event,when,where, it's free or paid) about events. | Must |
 | REQ-03 | The system must provide the user with the ability to vew route options to reach events. | Must |
 | REQ-04 | The system must provide the organizers with the ability to create events. | Must |
