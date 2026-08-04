@@ -102,3 +102,44 @@
 | REQ-20 | The system won't offer priority discounts to users. | Won't |
 | REQ-21 | The system won't generate QR codes for reservations. | Won't |
 | REQ-22 | The system won't support reservation cancellation. | Won't |n't |
+
+
+# 🎙️ Pitch de Presentación - Doday
+
+---
+
+## 1. Presentación e Impacto
+
+> **"¿Quién de los que está aquí se sabe al menos tres eventos culturales que estén pasando este viernes en Medellín?"**
+
+La gran mayoría se queda en blanco. Y por eso creamos **Doday**, la página web que redefine la manera en que locales, residentes y viajeros descubren la cultura en la ciudad.
+
+---
+
+## 2. Problema, Oportunidad y Necesidad
+
+Si un residente o un turista en Medellín quiere hacer algo diferente a las 6:00 p.m., el proceso es frustrante:
+
+* Revisar decenas de cuentas de Instagram.
+* Buscar en sitios web dispersos.
+* Terminar cayendo en los mismos lugares de siempre.
+
+Medellín tiene una oferta cultural increíble, pero está **fragmentada**. Quienes están en la ciudad no carecen de interés; carecen de tiempo y de un canal directo.
+
+---
+
+## 3. Solución y Valor Agregado
+
+Para resolver esta fricción creamos **Doday**. A diferencia de las guías tradicionales o las tiqueteras masivas que solo promocionan eventos comerciales, Doday funciona como un **radar cultural personalizado** para tu día a día.
+
+En lugar de abrumarte con miles de opciones para que las busques tú mismo, **Doday detecta lo que está sucediendo ahora mismo muy cerca de ti**. Así convertimos a Medellín en una cartelera viva, conectando también a los pequeños gestores culturales con la gente que tienen al lado.
+
+---
+
+## 4. Estado del Proyecto y Cierre
+
+Actualmente nos encontramos en la **fase de desarrollo inicial de nuestro MVP** *(Producto Mínimo Viable)*, trabajando en la arquitectura del sistema y la integración de las primeras APIs de mapas y eventos.
+
+Estamos afinando el motor que garantizará que nadie en Medellín vuelva a decir: **"¿qué hay pa' hacer?"**.
+
+*¡Muchas gracias!*
