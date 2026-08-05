@@ -82,25 +82,25 @@ The operational limitations of DODAY include:
 #### 🟡 SHOULD HAVE (Important Requirements for Complete User Experience)
 | Requirement ID | Name | Requirement |
 |---|---|---|
-| REQ-12 | Create an Account | The system MUST allow users and cultural managers to register and create a personal account. |
-| REQ-16 | Save Event Favorites | The system MUST allow authenticated or guest users to bookmark events into a temporary favorites list. |
-| REQ-17 | View Saved Favorites | The system MUST provide a dedicated interface panel to view and manage saved favorite events. |
-| REQ-18 | Share Event Link | The system MUST enable users to copy direct web URLs of specific event detail pages to share externally. |
-| REQ-19 | Keyword Event Search | The system MUST allow users to search events using text keywords matched against titles and descriptions. |
-| REQ-20 | Reset Search Filters | The system MUST provide a single control action to clear all active search filters and restore default parameters. |
-| REQ-26 | Geographical Boundary Validation | The system MUST validate that input accommodation addresses fall within supported city service boundaries. |
+| REQ-12 | Create an Account | The system SHOULD allow users and cultural managers to register and create a personal account. |
+| REQ-16 | Save Event Favorites | The system SHOULD allow authenticated or guest users to bookmark events into a temporary favorites list. |
+| REQ-17 | View Saved Favorites | The system SHOULD provide a dedicated interface panel to view and manage saved favorite events. |
+| REQ-18 | Share Event Link | The system SHOULD enable users to copy direct web URLs of specific event detail pages to share externally. |
+| REQ-19 | Keyword Event Search | The system SHOULD allow users to search events using text keywords matched against titles and descriptions. |
+| REQ-20 | Reset Search Filters | The system SHOULD provide a single control action to clear all active search filters and restore default parameters. |
+| REQ-26 | Geographical Boundary Validation | The system SHOULD validate that input accommodation addresses fall within supported city service boundaries. |
 
 #### 🟢 COULD HAVE (Desirable Administrative & Community Features)
 | Requirement ID | Name | Requirement |
 |---|---|---|
-| REQ-04 | Create Events | The system MUST provide an administrative web interface to manually create custom local events. |
-| REQ-05 | Edit Events | The system MUST allow authorized administrators to modify existing event details in the database. |
-| REQ-06 | Delete Events | The system MUST allow authorized administrators to remove existing events from the system database. |
-| REQ-22 | Free Admission Filter | The system MUST allow filtering events to display exclusively free-entry activities. |
-| REQ-23 | Real-Time Event Badges | The system MUST display visual badge indicators for real-time status such as "Happening Today" or "Free Entry". |
-| REQ-24 | Community Event Submission | The system MUST provide a public web form allowing local cultural managers to submit event proposals. |
-| REQ-25 | Admin Submission Moderation | The system MUST provide administrative workflows to approve or reject community-submitted events. |
-| REQ-27 | Layout View Switcher | The system MUST allow users to toggle UI layout modes between a split map/list view and a full-screen map view. |
+| REQ-04 | Create Events | The system COULD provide an administrative web interface to manually create custom local events. |
+| REQ-05 | Edit Events | The system COULD allow authorized administrators to modify existing event details in the database. |
+| REQ-06 | Delete Events | The system COULD allow authorized administrators to remove existing events from the system database. |
+| REQ-22 | Free Admission Filter | The system COULD allow filtering events to display exclusively free-entry activities. |
+| REQ-23 | Real-Time Event Badges | The system COULD display visual badge indicators for real-time status such as "Happening Today" or "Free Entry". |
+| REQ-24 | Community Event Submission | The system COULD provide a public web form allowing local cultural managers to submit event proposals. |
+| REQ-25 | Admin Submission Moderation | The system COULD provide administrative workflows to approve or reject community-submitted events. |
+| REQ-27 | Layout View Switcher | The system COULD allow users to toggle UI layout modes between a split map/list view and a full-screen map view. |
 
 
 
