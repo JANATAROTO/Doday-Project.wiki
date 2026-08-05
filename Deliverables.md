@@ -118,3 +118,25 @@ Usability requirements define measurable effectiveness, efficiency, and satisfac
 | REQ-11 | Favorite Events Saving | The system should save events to a session-based favorites list. | Users save an event to favorites in 1 click/tap, with visual confirmation shown within 1 second in 100% of test cases. |
 | REQ-16 | Keyword Event Search | The system should search events by keyword. | 90% of users successfully retrieve a target event using keyword search in under 15 seconds. |
 | REQ-18 | Search Filter Reset | The system should clear all applied search filters. | Filters reset to default in 1 click, with 90% of users locating the reset control unassisted on first use. |
+
+## 2.2 Usability requirements
+
+| Requirement ID | Requirement Name | Usability Criterion | Description |
+| :--- | :--- | :--- | :--- |
+| **USAB-01** | Navigation Speed | Efficiency | The web application MUST allow users to access the full details of any displayed event from the main interactive map in no more than 3 clicks. |
+| **USAB-02** | Responsive Layout | Satisfaction | The web application layout MUST automatically adapt to be fully functional on desktop, tablet, and mobile web viewports without horizontal scrolling. |
+| **USAB-03** | Error Feedback | Effectiveness | The system MUST display a clear, actionable feedback message (e.g., "No events found. Try expanding your search radius") when a user's filter criteria yield zero results. |
+| **USAB-04** | Intuitive Map Controls | Efficiency | The interactive map MUST support standard intuitive gesture controls (e.g., scroll-to-zoom, drag-to-pan) to facilitate spatial exploration without requiring user training. |
+| **USAB-05** | Visual Contrast | Satisfaction | The user interface MUST enforce a minimum color contrast ratio of 4.5:1 for all text elements against their backgrounds to ensure readability for all users (WCAG 2.1 AA). |
+| **USAB-06** | Filter Reset Control | Effectiveness | The system MUST provide a single, easily visible "Clear Filters" button that instantly resets all date, distance, and category filters to their default states. |
+
+## 2.3 Logical database requirements
+
+| Requirement ID | Requirement Name | Database Aspect Covered | Description |
+| :--- | :--- | :--- | :--- |
+| **DBR-01** | Event Entity & Spatial Data | Data Entities, Information Types & Accessing Capabilities | The database MUST store event entities with attributes including unique ID, title, description, category ID, start timestamp, end timestamp, venue address, ticket URL, price, and a PostGIS `GEOMETRY(Point, 4326)` field for spatial coordinates. The database MUST support high-frequency spatial distance read queries indexed via GIST spatial indexes. |
+| **DBR-02** | Accommodation Session Data | Types of Information & Frequency of Use | The database MUST temporarily store user accommodation search sessions, containing session tokens, accommodation coordinates (`GEOMETRY(Point, 4326)`), search radius, and check-in/check-out dates. Read/write operations MUST support high frequency during active user exploration sessions. |
+| **DBR-03** | Category Taxonomy Entity | Entities, Relationships & Accessing Capabilities | The database MUST maintain a normalized `Categories` entity (ID, category name, icon identifier, description) linked via a 1-to-N relationship to the `Events` entity. Access capabilities MUST allow concurrent, read-heavy queries with low write/update frequency. |
+| **DBR-04** | API Sync Log Entity | Information Types & Data Integrity | The database MUST maintain an `API_Sync_Logs` entity to track automated ingestion jobs from third-party APIs (Eventbrite, Ticketmaster), recording sync timestamp, records fetched count, status code, and error traces. Writes MUST occur on a periodic batch schedule. |
+| **DBR-05** | Bookmarked Favorites Junction | Data Entities & Relationships | The database MUST manage a Many-to-Many (M:N) relationship table (`User_Favorites`) linking session/user IDs to favorited Event IDs, enforcing foreign key constraints with cascading deletes when an event is deleted. |
+| **DBR-06** | Data Retention & Referential Integrity | Integrity Constraints & Data Retention Requirements | The database MUST enforce integrity constraints including non-null mandatory start timestamps, valid geographical boundary checks for PostGIS coordinates, and automated retention policies that archive or purge past events 30 days after their scheduled end date. |
