@@ -108,3 +108,19 @@ The operational limitations of DODAY include:
 | Requirement ID | Requirement | Priority |
 |---|---|---|
 | REQ-26 | The system won't support calendar file (.ics) exports in Release 1.0. | Won't |
+
+
+## 2.2. Usability requirements
+
+Usability requirements define measurable effectiveness, efficiency, and satisfaction criteria for the Doday platform, ensuring travelers can accomplish their goals with minimal effort and error.
+
+| Requirement ID | Name | Requirement | Validation Criteria |
+|---|---|---|---|
+| REQ-01 | Accommodation Location Input | The system must capture the user's accommodation location on the map. | 90% of users successfully pin their accommodation location in under 30 seconds during usability testing. |
+| REQ-04 | Search Radius Selector | The system must filter events within a user-defined radius. | Users adjust the search radius and see updated results in under 2 seconds, with 90% completing the task unassisted. |
+| REQ-06 | Map Marker Interaction | The system must enable marker interaction to show event summary pop-ups. | 95% of users successfully open a marker's summary pop-up within 2 taps/clicks on first use. |
+| REQ-07 | Event Preview Card | The system must display a preview card for the selected marker. | Preview card loads within 1 second of marker selection; 90% of users correctly identify title, date, and distance without further navigation. |
+| REQ-08 | Event Proximity Sorting | The system must sort the event list by proximity. | 90% of users correctly identify the closest event from the sorted list within 10 seconds. |
+| REQ-11 | Favorite Events Saving | The system should save events to a session-based favorites list. | Users save an event to favorites in 1 click/tap, with visual confirmation shown within 1 second in 100% of test cases. |
+| REQ-16 | Keyword Event Search | The system should search events by keyword. | 90% of users successfully retrieve a target event using keyword search in under 15 seconds. |
+| REQ-18 | Search Filter Reset | The system should clear all applied search filters. | Filters reset to default in 1 click, with 90% of users locating the reset control unassisted on first use. |
