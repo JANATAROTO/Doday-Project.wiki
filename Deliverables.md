@@ -46,16 +46,18 @@ The operational limitations of DODAY include:
 ## 2.1 Functional Requirements (FR)
 
 ### Top 10 Prioritized Functional Requirements (MoSCoW Method)
-1. **[REQ-01] [Location Input]:** The system MUST capture the user's accommodation address or geographic location on the interactive map.
-2. **[REQ-02] [Information of Events]:** The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data.
-3. **[REQ-07] [Date Range Filtering]:** The system MUST filter events based on user-specified check-in and check-out stay dates.
-4. **[REQ-08] [Search Radius Selector]:** The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation.
-5. **[REQ-09] [Interactive Map Visualization]:** The system MUST render an interactive web map displaying markers for all filtered events.
-6. **[REQ-10] [Map Marker Interaction & Preview]:** The system MUST allow users to interact with map markers to view quick event summary pop-up cards.
-7. **[REQ-11] [Category Filtering]:** The system MUST filter events according to user-selected cultural and leisure categories.
-8. **[REQ-14] [Event Proximity Sorting]:** The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date.
-9. **[REQ-03] [Routes to the Event]:** The system MUST calculate and display estimated transit distance and routes from the accommodation to the selected event.
-10. **[REQ-13] [External API Synchronization]:** The system MUST periodically fetch and ingest event data from third-party APIs (e.g., Ticketmaster, Eventbrite).
+| Requirement ID | Name | Requirement |
+|---|---|---|
+| REQ-01 | Location Input | The system MUST capture the user's accommodation address or geographic location on the interactive map. |
+| REQ-02 | Information of Events | The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data. |
+| REQ-07 | Date Range Filtering | The system MUST filter events based on user-specified check-in and check-out stay dates. |
+| REQ-08 | Search Radius Selector | The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation. |
+| REQ-09 | Interactive Map Visualization | The system MUST render an interactive web map displaying markers for all filtered events. |
+| REQ-10 | Map Marker Interaction & Preview | The system MUST allow users to interact with map markers to view quick event summary pop-up cards. |
+| REQ-11 | Category Filtering | The system MUST filter events according to user-selected cultural and leisure categories. |
+| REQ-14 | Event Proximity Sorting | The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date. |
+| REQ-03 | Routes to the Event | The system MUST calculate and display estimated transit distance and routes from the accommodation to the selected event. |
+| REQ-13 | External API Synchronization | The system MUST periodically fetch and ingest event data from third-party APIs (e.g., Ticketmaster, Eventbrite). |
 
 ---
 
