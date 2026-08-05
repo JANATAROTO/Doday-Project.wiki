@@ -46,81 +46,50 @@ The operational limitations of DODAY include:
 ## 2.1 Functional Requirements (FR)
 
 ### Top 10 Prioritized Functional Requirements (MoSCoW Method)
-
-| Requirement ID | Name | Requirement |
-|---|---|---|
-| REQ-01 |  Location Input | The system MUST capture the user's accommodation address or geographical location on the interactive map. |
-| REQ-02 | Date Range Selection | The system MUST filter events based on user-specified check-in and check-out stay dates. |
-| REQ-04 | Search Radius Selector | The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation. |
-| REQ-05 | Interactive Map Visualization | The system MUST render an interactive web map displaying markers for all filtered events. |
-| REQ-06 | Map Marker Interaction | The system MUST allow users to interact with map markers to view quick event summary pop-ups. |
-| REQ-07 | Event Preview Card | The system MUST display a preview summary card (title, date, category, distance) when a map marker is selected. |
-| REQ-08 | Event Proximity Sorting | The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date. |
-| REQ-09 | Detailed Event View | The system MUST present complete event details, including venue, schedule, price, full description, and organizer info. |
-| REQ-03 | Category Filtering | The system MUST filter events according to user-selected cultural and leisure categories. |
-| REQ-13 | External API Synchronization | The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite). |
+1. **[REQ-01] [Location Input]:** The system MUST capture the user's accommodation address or geographic location on the interactive map.
+2. **[REQ-02] [Information of Events]:** The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data.
+3. **[REQ-07] [Date Range Filtering]:** The system MUST filter events based on user-specified check-in and check-out stay dates.
+4. **[REQ-08] [Search Radius Selector]:** The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation.
+5. **[REQ-09] [Interactive Map Visualization]:** The system MUST render an interactive web map displaying markers for all filtered events.
+6. **[REQ-10] [Map Marker Interaction & Preview]:** The system MUST allow users to interact with map markers to view quick event summary pop-up cards.
+7. **[REQ-11] [Category Filtering]:** The system MUST filter events according to user-selected cultural and leisure categories.
+8. **[REQ-14] [Event Proximity Sorting]:** The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date.
+9. **[REQ-03] [Routes to the Event]:** The system MUST calculate and display estimated transit distance and routes from the accommodation to the selected event.
+10. **[REQ-13] [External API Synchronization]:** The system MUST periodically fetch and ingest event data from third-party APIs (e.g., Ticketmaster, Eventbrite).
 
 ---
+
 ### Complete List of 27 Functional Requirements (MoSCoW Framework)
-### Must Have
 
-| Requirement ID | Requirement | Priority |
-|---|---|---|
-| REQ-01 | The system must capture the user's accommodation location on the map. | Must |
-| REQ-02 | The system must filter events by check-in and check-out dates. | Must |
-| REQ-03 | The system must filter events by category. | Must |
-| REQ-04 | The system must filter events within a user-defined radius. | Must |
-| REQ-05 | The system must render an interactive map displaying event markers. | Must |
-| REQ-06 | The system must enable marker interaction to show event summary pop-ups. | Must |
-| REQ-07 | The system must display a preview card for the selected marker. | Must |
-| REQ-08 | The system must sort the event list by proximity. | Must |
-| REQ-09 | The system must present complete event details. | Must |
-| REQ-10 | The system must provide a direct link to external navigation tools. | Must |
-| REQ-13 | The system must sync event data from external APIs. | Must |
-| REQ-21 | The system must display direct links to external ticketing platforms. | Must |
+#### 🔴 MUST HAVE (Essential Core Requirements for MVP)
+* **[REQ-01] [Location Input]:** The system MUST capture the user's accommodation address or geographic location on the interactive map.
+* **[REQ-02] [Information of Events]:** The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data.
+* **[REQ-03] [Routes to the Event]:** The system MUST calculate and display estimated transit distance and travel time from the accommodation to the selected event.
+* **[REQ-07] [Date Range Filtering]:** The system MUST filter events based on user-specified check-in and check-out stay dates.
+* **[REQ-08] [Search Radius Selector]:** The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation.
+* **[REQ-09] [Interactive Map Visualization]:** The system MUST render an interactive web map displaying markers for all filtered events.
+* **[REQ-10] [Map Marker Interaction & Preview]:** The system MUST allow users to interact with map markers to view quick event summary pop-up cards.
+* **[REQ-11] [Category Filtering]:** The system MUST filter events according to user-selected cultural and leisure categories.
+* **[REQ-13] [External API Synchronization]:** The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite).
+* **[REQ-14] [Event Proximity Sorting]:** The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date.
+* **[REQ-15] [External Navigation Link]:** The system MUST provide a direct link to open event coordinates in external web mapping tools.
+* **[REQ-21] [External Ticketing Link]:** The system MUST display direct web links to official external ticketing platforms for purchasing admission.
 
-### Should Have
+#### 🟡 SHOULD HAVE (Important Requirements for Complete User Experience)
+* **[REQ-12] [Create an Account]:** The system MUST allow users and cultural managers to register and create a personal account.
+* **[REQ-16] [Save Event Favorites]:** The system MUST allow authenticated or guest users to bookmark events into a temporary favorites list.
+* **[REQ-17] [View Saved Favorites]:** The system MUST provide a dedicated interface panel to view and manage saved favorite events.
+* **[REQ-18] [Share Event Link]:** The system MUST enable users to copy direct web URLs of specific event detail pages to share externally.
+* **[REQ-19] [Keyword Event Search]:** The system MUST allow users to search events using text keywords matched against titles and descriptions.
+* **[REQ-20] [Reset Search Filters]:** The system MUST provide a single control action to clear all active search filters and restore default parameters.
+* **[REQ-26] [Geographical Boundary Validation]:** The system MUST validate that input accommodation addresses fall within supported city service boundaries.
 
-| Requirement ID | Requirement | Priority |
-|---|---|---|
-| REQ-11 | The system should save events to a session-based favorites list. | Should |
-| REQ-12 | The system should provide a panel to manage saved favorite events. | Should |
-| REQ-15 | The system should share event URLs via clipboard. | Should |
-| REQ-16 | The system should search events by keyword. | Should |
-| REQ-18 | The system should clear all applied search filters. | Should |
-| REQ-19 | The system should calculate transit distance and duration to events. | Should |
-| REQ-25 | The system should validate accommodation addresses within service boundaries. | Should |
-
-### Could Have
-
-| Requirement ID | Requirement | Priority |
-|---|---|---|
-| REQ-14 | The system could provide an admin interface to create events. | Could |
-| REQ-17 | The system could filter free-admission events. | Could |
-| REQ-20 | The system could manage existing events through edit or delete actions. | Could |
-| REQ-22 | The system could display real-time status badges for events. | Could |
-| REQ-23 | The system could provide a form for community event submissions. | Could |
-| REQ-24 | The system could moderate community-submitted events. | Could |
-| REQ-27 | The system could switch between split map/list and full-screen map views. | Could |
-
-### Won't Have (this time)
-
-| Requirement ID | Requirement | Priority |
-|---|---|---|
-| REQ-26 | The system won't support calendar file (.ics) exports in Release 1.0. | Won't |
-
-
-## 2.2. Usability requirements
-
-Usability requirements define measurable effectiveness, efficiency, and satisfaction criteria for the Doday platform, ensuring travelers can accomplish their goals with minimal effort and error.
-
-| Requirement ID | Name | Requirement | Validation Criteria |
-|---|---|---|---|
-| REQ-01 | Accommodation Location Input | The system must capture the user's accommodation location on the map. | 90% of users successfully pin their accommodation location in under 30 seconds during usability testing. |
-| REQ-04 | Search Radius Selector | The system must filter events within a user-defined radius. | Users adjust the search radius and see updated results in under 2 seconds, with 90% completing the task unassisted. |
-| REQ-06 | Map Marker Interaction | The system must enable marker interaction to show event summary pop-ups. | 95% of users successfully open a marker's summary pop-up within 2 taps/clicks on first use. |
-| REQ-07 | Event Preview Card | The system must display a preview card for the selected marker. | Preview card loads within 1 second of marker selection; 90% of users correctly identify title, date, and distance without further navigation. |
-| REQ-08 | Event Proximity Sorting | The system must sort the event list by proximity. | 90% of users correctly identify the closest event from the sorted list within 10 seconds. |
-| REQ-11 | Favorite Events Saving | The system should save events to a session-based favorites list. | Users save an event to favorites in 1 click/tap, with visual confirmation shown within 1 second in 100% of test cases. |
-| REQ-16 | Keyword Event Search | The system should search events by keyword. | 90% of users successfully retrieve a target event using keyword search in under 15 seconds. |
-| REQ-18 | Search Filter Reset | The system should clear all applied search filters. | Filters reset to default in 1 click, with 90% of users locating the reset control unassisted on first use. |
+#### 🟢 COULD HAVE (Desirable Administrative & Community Features)
+* **[REQ-04] [Create Events]:** The system MUST provide an administrative web interface to manually create custom local events.
+* **[REQ-05] [Edit Events]:** The system MUST allow authorized administrators to modify existing event details in the database.
+* **[REQ-06] [Delete Events]:** The system MUST allow authorized administrators to remove existing events from the system database.
+* **[REQ-22] [Free Admission Filter]:** The system MUST allow filtering events to display exclusively free-entry activities.
+* **[REQ-23] [Real-Time Event Badges]:** The system MUST display visual badge indicators for real-time status such as "Happening Today" or "Free Entry".
+* **[REQ-24] [Community Event Submission]:** The system MUST provide a public web form allowing local cultural managers to submit event proposals.
+* **[REQ-25] [Admin Submission Moderation]:** The system MUST provide administrative workflows to approve or reject community-submitted events.
+* **[REQ-27] [Layout View Switcher]:** The system MUST allow users to toggle UI layout modes between a split map/list view and a full-screen map view.
