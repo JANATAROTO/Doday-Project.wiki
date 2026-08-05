@@ -49,7 +49,7 @@ The operational limitations of DODAY include:
 
 | Requirement ID | Name | Requirement |
 |---|---|---|
-| REQ-01 | Accommodation Location Input | The system MUST capture the user's accommodation address or geographical location on the interactive map. |
+| REQ-01 |  Location Input | The system MUST capture the user's accommodation address or geographical location on the interactive map. |
 | REQ-02 | Date Range Selection | The system MUST filter events based on user-specified check-in and check-out stay dates. |
 | REQ-04 | Search Radius Selector | The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation. |
 | REQ-05 | Interactive Map Visualization | The system MUST render an interactive web map displaying markers for all filtered events. |
