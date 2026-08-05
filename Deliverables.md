@@ -161,8 +161,8 @@ Usability requirements define measurable effectiveness, efficiency, and satisfac
 ## 4.1 GitHub Project Board & Sprint 1 Backlog
 Our team manages software requirements and development tasks using GitHub Projects. User stories and technical tasks for Sprint 1 have been created, estimated, and assigned based on our prioritized Functional Requirements.
 
-* **GitHub Repository:** [Insert Link to Repository]
-* **GitHub Project Board:** [Insert Link to Project Board]
+* **GitHub Repository:** https://youtu.be/JK-keD23kvc
+* **GitHub Project Board:** https://github.com/JANATAROTO/Doday-Project/projects
 
 ---
 
