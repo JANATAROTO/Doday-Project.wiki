@@ -91,14 +91,16 @@ The operational limitations of DODAY include:
 | REQ-26 | Geographical Boundary Validation | The system MUST validate that input accommodation addresses fall within supported city service boundaries. |
 
 #### 🟢 COULD HAVE (Desirable Administrative & Community Features)
-* **[REQ-04] [Create Events]:** The system MUST provide an administrative web interface to manually create custom local events.
-* **[REQ-05] [Edit Events]:** The system MUST allow authorized administrators to modify existing event details in the database.
-* **[REQ-06] [Delete Events]:** The system MUST allow authorized administrators to remove existing events from the system database.
-* **[REQ-22] [Free Admission Filter]:** The system MUST allow filtering events to display exclusively free-entry activities.
-* **[REQ-23] [Real-Time Event Badges]:** The system MUST display visual badge indicators for real-time status such as "Happening Today" or "Free Entry".
-* **[REQ-24] [Community Event Submission]:** The system MUST provide a public web form allowing local cultural managers to submit event proposals.
-* **[REQ-25] [Admin Submission Moderation]:** The system MUST provide administrative workflows to approve or reject community-submitted events.
-* **[REQ-27] [Layout View Switcher]:** The system MUST allow users to toggle UI layout modes between a split map/list view and a full-screen map view.
+| Requirement ID | Name | Requirement |
+|---|---|---|
+| REQ-04 | Create Events | The system MUST provide an administrative web interface to manually create custom local events. |
+| REQ-05 | Edit Events | The system MUST allow authorized administrators to modify existing event details in the database. |
+| REQ-06 | Delete Events | The system MUST allow authorized administrators to remove existing events from the system database. |
+| REQ-22 | Free Admission Filter | The system MUST allow filtering events to display exclusively free-entry activities. |
+| REQ-23 | Real-Time Event Badges | The system MUST display visual badge indicators for real-time status such as "Happening Today" or "Free Entry". |
+| REQ-24 | Community Event Submission | The system MUST provide a public web form allowing local cultural managers to submit event proposals. |
+| REQ-25 | Admin Submission Moderation | The system MUST provide administrative workflows to approve or reject community-submitted events. |
+| REQ-27 | Layout View Switcher | The system MUST allow users to toggle UI layout modes between a split map/list view and a full-screen map view. |
 
 
 
