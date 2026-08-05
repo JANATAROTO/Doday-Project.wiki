@@ -143,7 +143,7 @@ Usability requirements define measurable effectiveness, efficiency, and satisfac
 
 # 3. Video
 
-* **Video Link:** [Insert YouTube or Vimeo Link Here]
+* **Video Link:** [https://youtu.be/JK-keD23kvc]
 * **Video Duration:** [e.g., 05:45] (Must be between 5:00 and 7:00 minutes)
 * **Team Members Present:** Samuel, Sebastián, Felipe.
 
