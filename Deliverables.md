@@ -64,18 +64,20 @@ The operational limitations of DODAY include:
 ### Complete List of 27 Functional Requirements (MoSCoW Framework)
 
 #### 🔴 MUST HAVE (Essential Core Requirements for MVP)
-* **[REQ-01] [Location Input]:** The system MUST capture the user's accommodation address or geographic location on the interactive map.
-* **[REQ-02] [Information of Events]:** The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data.
-* **[REQ-03] [Routes to the Event]:** The system MUST calculate and display estimated transit distance and travel time from the accommodation to the selected event.
-* **[REQ-07] [Date Range Filtering]:** The system MUST filter events based on user-specified check-in and check-out stay dates.
-* **[REQ-08] [Search Radius Selector]:** The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation.
-* **[REQ-09] [Interactive Map Visualization]:** The system MUST render an interactive web map displaying markers for all filtered events.
-* **[REQ-10] [Map Marker Interaction & Preview]:** The system MUST allow users to interact with map markers to view quick event summary pop-up cards.
-* **[REQ-11] [Category Filtering]:** The system MUST filter events according to user-selected cultural and leisure categories.
-* **[REQ-13] [External API Synchronization]:** The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite).
-* **[REQ-14] [Event Proximity Sorting]:** The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date.
-* **[REQ-15] [External Navigation Link]:** The system MUST provide a direct link to open event coordinates in external web mapping tools.
-* **[REQ-21] [External Ticketing Link]:** The system MUST display direct web links to official external ticketing platforms for purchasing admission.
+| Requirement ID | Name | Requirement |
+|---|---|---|
+| REQ-01 | Location Input | The system MUST capture the user's accommodation address or geographic location on the interactive map. |
+| REQ-02 | Information of Events | The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data. |
+| REQ-03 | Routes to the Event | The system MUST calculate and display estimated transit distance and travel time from the accommodation to the selected event. |
+| REQ-07 | Date Range Filtering | The system MUST filter events based on user-specified check-in and check-out stay dates. |
+| REQ-08 | Search Radius Selector | The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation. |
+| REQ-09 | Interactive Map Visualization | The system MUST render an interactive web map displaying markers for all filtered events. |
+| REQ-10 | Map Marker Interaction & Preview | The system MUST allow users to interact with map markers to view quick event summary pop-up cards. |
+| REQ-11 | Category Filtering | The system MUST filter events according to user-selected cultural and leisure categories. |
+| REQ-13 | External API Synchronization | The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite). |
+| REQ-14 | Event Proximity Sorting | The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date. |
+| REQ-15 | External Navigation Link | The system MUST provide a direct link to open event coordinates in external web mapping tools. |
+| REQ-21 | External Ticketing Link | The system MUST display direct web links to official external ticketing platforms for purchasing admission. |
 
 #### 🟡 SHOULD HAVE (Important Requirements for Complete User Experience)
 * **[REQ-12] [Create an Account]:** The system MUST allow users and cultural managers to register and create a personal account.
