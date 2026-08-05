@@ -140,3 +140,43 @@ Usability requirements define measurable effectiveness, efficiency, and satisfac
 | **DBR-04** | API Sync Log Entity | Information Types & Data Integrity | The database MUST maintain an `API_Sync_Logs` entity to track automated ingestion jobs from third-party APIs (Eventbrite, Ticketmaster), recording sync timestamp, records fetched count, status code, and error traces. Writes MUST occur on a periodic batch schedule. |
 | **DBR-05** | Bookmarked Favorites Junction | Data Entities & Relationships | The database MUST manage a Many-to-Many (M:N) relationship table (`User_Favorites`) linking session/user IDs to favorited Event IDs, enforcing foreign key constraints with cascading deletes when an event is deleted. |
 | **DBR-06** | Data Retention & Referential Integrity | Integrity Constraints & Data Retention Requirements | The database MUST enforce integrity constraints including non-null mandatory start timestamps, valid geographical boundary checks for PostGIS coordinates, and automated retention policies that archive or purge past events 30 days after their scheduled end date. |
+
+# 3. Video
+
+* **Video Link:** [Insert YouTube or Vimeo Link Here]
+* **Video Duration:** [e.g., 05:45] (Must be between 5:00 and 7:00 minutes)
+* **Team Members Present:** Samuel, Sebastián, Felipe.
+
+### Video Agenda Breakdown:
+1. **Introduction & Team Presentation:** Project name (DODAY) and presentation of team members.
+2. **Problem & Opportunity:** Friction faced by tourists and travelers finding nearby events during their stay in Medellín.
+3. **Proposed Solution & Value Proposition:** DODAY as a dynamic, hyperlocal cultural radar web application connecting users with real-time nearby activities.
+4. **Top 10 Functional Requirements:** Explanation of the Top 10 prioritized functional requirements (REQ-01, REQ-02, REQ-07, REQ-08, REQ-09, REQ-10, REQ-11, REQ-14, REQ-03, REQ-13) and how they support the core MVP user flow.
+5. **Sprint 1 Project Status & Closing:** Overview of the initial web architecture, external API integration plans, and next steps.
+
+---
+
+# 4. Project Management
+
+## 4.1 GitHub Project Board & Sprint 1 Backlog
+Our team manages software requirements and development tasks using GitHub Projects. User stories and technical tasks for Sprint 1 have been created, estimated, and assigned based on our prioritized Functional Requirements.
+
+* **GitHub Repository:** [Insert Link to Repository]
+* **GitHub Project Board:** [Insert Link to Project Board]
+
+---
+
+## 4.2 Sprint 1 Retrospective Report
+
+* **What should we continue to do (Best Practices)?**
+  * Maintain clear async updates on Discord/WhatsApp alongside weekly sync meetings.
+  * Enforce standard GitHub commit conventions and link PRs directly to backlog issue IDs (REQ-XX).
+  * Keep functional requirements implementation-free and structured around user value.
+
+* **What should we start doing (Process Improvements)?**
+  * Establish automated unit testing workflows in GitHub Actions for API integration modules.
+  * Mock external API response payloads early to allow parallel frontend and backend development.
+
+* **What should we stop doing (Process Problems & Bottlenecks)?**
+  * Postponing Wiki documentation updates until right before deliverable deadlines.
+  * Discussing non-MVP features (e.g., advanced user profiles) before completing core location search functionality.
