@@ -80,13 +80,15 @@ The operational limitations of DODAY include:
 | REQ-21 | External Ticketing Link | The system MUST display direct web links to official external ticketing platforms for purchasing admission. |
 
 #### 🟡 SHOULD HAVE (Important Requirements for Complete User Experience)
-* **[REQ-12] [Create an Account]:** The system MUST allow users and cultural managers to register and create a personal account.
-* **[REQ-16] [Save Event Favorites]:** The system MUST allow authenticated or guest users to bookmark events into a temporary favorites list.
-* **[REQ-17] [View Saved Favorites]:** The system MUST provide a dedicated interface panel to view and manage saved favorite events.
-* **[REQ-18] [Share Event Link]:** The system MUST enable users to copy direct web URLs of specific event detail pages to share externally.
-* **[REQ-19] [Keyword Event Search]:** The system MUST allow users to search events using text keywords matched against titles and descriptions.
-* **[REQ-20] [Reset Search Filters]:** The system MUST provide a single control action to clear all active search filters and restore default parameters.
-* **[REQ-26] [Geographical Boundary Validation]:** The system MUST validate that input accommodation addresses fall within supported city service boundaries.
+| Requirement ID | Name | Requirement |
+|---|---|---|
+| REQ-12 | Create an Account | The system MUST allow users and cultural managers to register and create a personal account. |
+| REQ-16 | Save Event Favorites | The system MUST allow authenticated or guest users to bookmark events into a temporary favorites list. |
+| REQ-17 | View Saved Favorites | The system MUST provide a dedicated interface panel to view and manage saved favorite events. |
+| REQ-18 | Share Event Link | The system MUST enable users to copy direct web URLs of specific event detail pages to share externally. |
+| REQ-19 | Keyword Event Search | The system MUST allow users to search events using text keywords matched against titles and descriptions. |
+| REQ-20 | Reset Search Filters | The system MUST provide a single control action to clear all active search filters and restore default parameters. |
+| REQ-26 | Geographical Boundary Validation | The system MUST validate that input accommodation addresses fall within supported city service boundaries. |
 
 #### 🟢 COULD HAVE (Desirable Administrative & Community Features)
 * **[REQ-04] [Create Events]:** The system MUST provide an administrative web interface to manually create custom local events.
