@@ -14,9 +14,9 @@
 | **Sebastian Martinez** |we start implementing the landing page with the RF1 AND RF3, because we see them to be verry important.| we have problems implementinf the api of google maps but we will resolve it this week | We will proceed with the remaining requirements selected for this sprint. |
 | **Juan Felipe Martinez** |Worked on the landing page development and advanced on the initial Sprint 1 requirements (RF1 and RF3). |Encountered technical difficulties while integrating the Google Maps API. | Resolve the Google Maps API integration issues and proceed with the remaining assigned Sprint 1 tasks.|
 
-# Weekly Report 4 (12/08 - 18/08)
+# Weekly Report 4 (05/08 - 11/08)
 
-| Integrante | What work did you complete last week? (12/08 - 18/08) | Are you facing any problem or issues? (12/08 - 18/08) | What have you planned for this week? (Sprint 2) |
+| Integrante | What work did you complete last week? (05/08 - 11/08) | Are you facing any problem or issues? (05/08 - 11/08) | What have you planned for this week? (Sprint 2) |
 |---|---|---|---|
 | **Samuel Aguilar** | | | |
 | **Sebastian Martinez** | | | |
