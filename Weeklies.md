@@ -19,5 +19,5 @@
 | Integrante | What work did you complete last week? (05/08 - 11/08) | Are you facing any problem or issues? (05/08 - 11/08) | What have you planned for this week? (Sprint 2) |
 |---|---|---|---|
 | **Samuel Aguilar** | Worked on refining the functional requirements and user flows for my assigned Sprint 1 backlog items focusing on optimizing the overall user experience.| None at the moment, ready to start development tasks for Sprint 2, though some aspects of the API and its proper functioning need to be polished. | Structure and configure the initial database migrations for the User, Event, and Location models, and prepare the assignment of requirements for the start of Sprint 2|
-| **Sebastian Martinez** | | | |
+| **Sebastian Martinez** | This week, we carried out REQ-04, REQ-05, and REQ-06 and checked their operation to prevent potential failures. | This week, we implemented REQ-04, REQ-05, and REQ-06 and verified their operation to prevent potential issues, and we replaced requirements REQ-01 and REQ-03 with REQ-08 and REQ-11. | |
 | **Juan Felipe Martinez** | | | |
