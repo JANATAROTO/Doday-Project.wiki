@@ -21,43 +21,43 @@
 
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
-| REQ-01 | Retrieve and display exact event location via Google Maps | Must |
-| REQ-02 | Display important information about events | Must |
-| REQ-03 | Show different routes to get to events | Must |
-| REQ-04 | Organizers can create their own events | Must |
-| REQ-05 | Organizers can edit their own events | Must |
-| REQ-06 | Organizers can delete their own events | Must |
-| NF-REQ-07 | App must be easy to use | NF |
+| REQ-01 | Location Input | Must |
+| REQ-02 | Information of Events | Must |
+| REQ-03 | Routes to the Event | Must |
+| REQ-07 | Date Range Filtering | Must |
+| REQ-08 | Search Radius Selector | Must |
+| REQ-09 | Interactive Map Visualization | Must |
+| REQ-10 | Map Marker Interaction & Preview | Must |
+| REQ-11 | Category Filtering | Must |
+| REQ-13 | External API Synchronization | Must |
+| REQ-14 | Event Proximity Sorting | Must |
+| REQ-15 | External Navigation Link | Must |
+| REQ-21 | External Ticketing Link | Must |
 
 ### Should Have
 
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
-| REQ-08 | Save favorite events to view later | Should |
-| REQ-09 | Mood/interest-based event filters | Should |
-| REQ-10 | Notifications of upcoming events | Should |
-| REQ-11 | Admin panel to moderate published events | Should |
-| REQ-12 | Create account using email | Should |
-| REQ-13 | Share events via link or social media | Should |
-| NF-REQ-14 | Clean and simple design | NF |
+| REQ-12 | Create an Account | Should |
+| REQ-16 | Save Event Favorites | Should |
+| REQ-17 | View Saved Favorites | Should |
+| REQ-18 | Share Event Link | Should |
+| REQ-19 | Keyword Event Search | Should |
+| REQ-20 | Reset Search Filters | Should |
+| REQ-26 | Geographical Boundary Validation | Should |
 
 ### Could Have
 
 | Requirement ID | Characteristics | Priority |
 |---|---|---|
-| REQ-15 | Sync with calendar apps | Could |
-| REQ-16 | Offline mode with downloadable maps | Could |
-| REQ-17 | Compatibility with computers and mobile phones | Could |
-| REQ-18 | View saved, booked, and past events in saved items section | Could |
-
-### Won't Have (this time)
-
-| Requirement ID | Characteristics | Priority |
-|---|---|---|
-| REQ-19 | Book tickets within the app | Won't |
-| REQ-20 | Priority discounts for users | Won't |
-| REQ-21 | Generate QR code for reservation | Won't |
-| REQ-22 | Cancel a booked reservation | Won't |
+| REQ-04 | Create Events | Could |
+| REQ-05 | Edit Events | Could |
+| REQ-06 | Delete Events | Could |
+| REQ-22 | Free Admission Filter | Could |
+| REQ-23 | Real-Time Event Badges | Could |
+| REQ-24 | Community Event Submission | Could |
+| REQ-25 | Admin Submission Moderation | Could |
+| REQ-27 | Layout View Switcher | Could |
 
 ## 4 Requirements Specification (Using template)
 
@@ -65,44 +65,43 @@
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-01 | The system must show each event's exact location using Google Maps. | Must |
-| REQ-02 | The system must display key information (about the event,when,where, it's free or paid) about events. | Must |
-| REQ-03 | The system must provide the user with the ability to vew route options to reach events. | Must |
-| REQ-04 | The system must provide the organizers with the ability to create events. | Must |
-| REQ-05 | The system must provide the organizers with the ability to editing events. | Must |
-| REQ-06 | The system must provide the organizers with the ability to delete events. | Must |
-| NF-REQ-07 | The system must provide an easy-to-use interface. | NF |
+| REQ-01 | The system MUST capture the user's accommodation address or geographic location on the interactive map. | Must |
+| REQ-02 | The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data. | Must |
+| REQ-03 | The system MUST calculate and display estimated transit distance and travel time from the accommodation to the selected event. | Must |
+| REQ-07 | The system MUST filter events based on user-specified check-in and check-out stay dates. | Must |
+| REQ-08 | The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation. | Must |
+| REQ-09 | The system MUST render an interactive web map displaying markers for all filtered events. | Must |
+| REQ-10 | The system MUST allow users to interact with map markers to view quick event summary pop-up cards. | Must |
+| REQ-11 | The system MUST filter events according to user-selected cultural and leisure categories. | Must |
+| REQ-13 | The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite). | Must |
+| REQ-14 | The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date. | Must |
+| REQ-15 | The system MUST provide a direct link to open event coordinates in external web mapping tools. | Must |
+| REQ-21 | The system MUST display direct web links to official external ticketing platforms for purchasing admission. | Must |
 
 ### Should Have
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-08 | The system should provide the users with the ability to save their favorite events for later viewing. | Should |
-| REQ-09 | The system should provide the uers with the ability to filter events based on user interests or mood. | Should |
-| REQ-10 | The system should notify users of upcoming events. | Should |
-| REQ-11 | The system should provide admisn with the ability to use a panel for event moderation. | Should |
-| REQ-12 | The system should provide users with the ability to register accounts via email. | Should |
-| REQ-13 | The system should be able to share events towards social media via link. | Should |
-| NF-REQ-14 | The system should feature a clean and simple design. | NF |
+| REQ-12 | The system SHOULD allow users and cultural managers to register and create a personal account. | Should |
+| REQ-16 | The system SHOULD allow authenticated or guest users to bookmark events into a temporary favorites list. | Should |
+| REQ-17 | The system SHOULD provide a dedicated interface panel to view and manage saved favorite events. | Should |
+| REQ-18 | The system SHOULD enable users to copy direct web URLs of specific event detail pages to share externally. | Should |
+| REQ-19 | The system SHOULD allow users to search events using text keywords matched against titles and descriptions. | Should |
+| REQ-20 | The system SHOULD provide a single control action to clear all active search filters and restore default parameters. | Should |
+| REQ-26 | The system SHOULD validate that input accommodation addresses fall within supported city service boundaries. | Should |
 
 ### Could Have
 
 | Requirement ID | Requirement | Priority |
 |---|---|---|
-| REQ-15 | The system could be able to sync events towards the calendar apps. | Could |
-| REQ-16 | The system could offer an offline mode with downloadable maps. | Could |
-| REQ-17 | The system could run on both computers and mobile phones. | Could |
-| REQ-18 | The system could provide the user with the ability to display saved, and past events in a dedicated section. | Could |
-
-### Won't Have (this time)
-
-| Requirement ID | Requirement | Priority |
-|---|---|---|
-| REQ-19 | The system won't provide the user with the ability to booking tickets for events. | Won't |
-| REQ-20 | The system won't provide the user with priority discounts to users. | Won't |
-| REQ-21 | The system won't provide the user with the ability togenerate QR codes for reservations. | Won't |
-| REQ-22 | The system won't provide the user with the ability to support reservation cancellation. | Won't |n't |
-
+| REQ-04 | The system COULD provide an administrative web interface to manually create custom local events. | Could |
+| REQ-05 | The system COULD allow authorized administrators to modify existing event details in the database. | Could |
+| REQ-06 | The system COULD allow authorized administrators to remove existing events from the system database. | Could |
+| REQ-22 | The system COULD allow filtering events to display exclusively free-entry activities. | Could |
+| REQ-23 | The system COULD display visual badge indicators for real-time status such as "Happening Today" or "Free Entry". | Could |
+| REQ-24 | The system COULD provide a public web form allowing local cultural managers to submit event proposals. | Could |
+| REQ-25 | The system COULD provide administrative workflows to approve or reject community-submitted events. | Could |
+| REQ-27 | The system COULD allow users to toggle UI layout modes between a split map/list view and a full-screen map view. | Could |
 
 # 🎙️ Pitch de Presentación - Doday
 
