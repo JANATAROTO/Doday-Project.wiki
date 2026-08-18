@@ -28,4 +28,4 @@
 |---|---|---|---|
 | **Samuel Aguilar** | Executed Sprint 2 planning by structuring and prioritizing tasks within the backlog. Additionally, conducted a technical investigation into the map API to determine the optimal approach for its integration.| None currently. The research into the map API successfully clarified previous uncertainties regarding its implementation and proper functioning. |research into the map API successfully clarified previous uncertainties regarding its implementation and proper functioning.	Initiate the technical implementation of the map API and commence active development on the assigned Sprint 2 backlog tasks |
 | **Sebastian Martinez** | We selected the requirements to be implemented in Sprint 2. | We haven't had any problems so far. | We plan to implement the requirements early in order to resolve any potential issues that may arise. |
-| **Juan Felipe Martinez** | | | |
+| **Juan Felipe Martinez** |Distributed requirements for Sprint 2 and started working on REQ-20 (Reset Search Filters). |No issues faced this week. |Finish REQ-20 (Reset Search Filters) and start working on the next assigned Sprint 2 requirements. |
