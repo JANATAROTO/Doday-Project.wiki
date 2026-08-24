@@ -34,6 +34,6 @@
 
 | Integrante | What work did you complete last week? (18/08 - 25/08) | Are you facing any problem or issues? (18/08 - 25/08) | What have you planned for this week? (26/08 - 01/08) |
 |---|---|---|---|
-| **Samuel Aguilar** |  |  |  |
+| **Samuel Aguilar** | Attended a coordination meeting with the project managers to align on project status. Commenced the active development phase for my assigned backlog requirements. | None at the moment. Development of the assigned backlog tasks is progressing smoothly without any blockers | Begin the integration of the functionalities developed by other team members and update the Git repository to ensure the codebase remains synchronized and up to date. |
 | **Sebastian Martinez** | I am continuing with the analysis and implementation of requirements REQ-18, REQ-19, and REQ-21. | I haven't encountered any problems so far. | test the added requirements to ensure there is enough time to fix errors. |
 | **Juan Felipe Martinez** |  |  |  |
