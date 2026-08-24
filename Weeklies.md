@@ -30,10 +30,11 @@
 | **Sebastian Martinez** | We selected the requirements to be implemented in Sprint 2. | We haven't had any problems so far. | We plan to implement the requirements early in order to resolve any potential issues that may arise. |
 | **Juan Felipe Martinez** |Distributed requirements for Sprint 2 and started working on REQ-20 (Reset Search Filters). |No issues faced this week. |Finish REQ-20 (Reset Search Filters) and start working on the next assigned Sprint 2 requirements. |
 
-# Weekly Report 5 (11/08 - 17/08)
+# Weekly Report 6 (18/08 - 25/08)
 
 | Integrante | What work did you complete last week? (18/08 - 25/08) | Are you facing any problem or issues? (18/08 - 25/08) | What have you planned for this week? (26/08 - 01/08) |
 |---|---|---|---|
 | **Samuel Aguilar** |  |  |  |
-| **Sebastian Martinez** |  |  |  |
+| **Sebastian Martinez** | 
+I am continuing with the analysis and implementation of requirements REQ-18, REQ-19, and REQ-21. | I haven't encountered any problems so far. |  |
 | **Juan Felipe Martinez** |  |  |  |
