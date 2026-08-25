@@ -145,4 +145,4 @@ Estamos afinando el motor que garantizará que nadie en Medellín vuelva a decir
 
 ## UML DIAGRAM
 
-<img width="1692" height="726" alt="{B9017780-2888-4F6B-BFC9-6CACB02CCC74}" src="https://github.com/user-attachments/assets/f8db8686-07cf-4579-a6fb-62f88995555a" />
+<img width="1897" height="855" alt="{FD767883-22C3-4B58-AB7F-55B1C48CD7BE}" src="https://github.com/user-attachments/assets/c4a284cd-07dc-4917-bcf4-32514657c5f4" />
