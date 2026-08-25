@@ -11,7 +11,7 @@
 ## 2 Product Vision Board
 
 ![Product Vision Board]
-<img width="1215" height="821" alt="Captura de pantalla 2026-07-27 165326" src="https://github.com/user-attachments/assets/cfc96be9-7643-45c9-be34-e830c13c7ad8" />
+<img width="1150" height="900" alt="{11C36F9F-7A49-4CC5-B2A2-B789D121B4AE}" src="https://github.com/user-attachments/assets/c1fa4269-d097-43c5-a39c-076f4fc04a21" />
 
 
 
