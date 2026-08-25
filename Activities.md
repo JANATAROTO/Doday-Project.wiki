@@ -11,7 +11,7 @@
 ## 2 Product Vision Board
 
 ![Product Vision Board]
-<img width="1150" height="900" alt="{11C36F9F-7A49-4CC5-B2A2-B789D121B4AE}" src="https://github.com/user-attachments/assets/c1fa4269-d097-43c5-a39c-076f4fc04a21" />
+<img width="1215" height="821" alt="image" src="https://github.com/user-attachments/assets/d5e96b1d-ee88-4ba5-a465-cd932bdb978d" />
 
 
 
