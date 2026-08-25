@@ -144,5 +144,5 @@ Estamos afinando el motor que garantizará que nadie en Medellín vuelva a decir
 *¡Muchas gracias!*
 
 ## UML DIAGRAM
+<img width="1880" height="830" alt="UML-Doday" src="https://github.com/user-attachments/assets/7e16100e-83ec-46b8-9067-17d82f7d0a8e" />
 
-<img width="1897" height="855" alt="{FD767883-22C3-4B58-AB7F-55B1C48CD7BE}" src="https://github.com/user-attachments/assets/c4a284cd-07dc-4917-bcf4-32514657c5f4" />
