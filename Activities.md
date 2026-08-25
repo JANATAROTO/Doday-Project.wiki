@@ -142,3 +142,7 @@ Actualmente nos encontramos en la **fase de desarrollo inicial de nuestro MVP** 
 Estamos afinando el motor que garantizará que nadie en Medellín vuelva a decir: **"¿qué hay pa' hacer?"**.
 
 *¡Muchas gracias!*
+
+## UML DIAGRAM
+
+<img width="1346" height="628" alt="{E83198DB-BDFF-4468-9871-57B2ED62DC85}" src="https://github.com/user-attachments/assets/6a318695-b0a6-4d4b-82a9-eb60c296729b" />
