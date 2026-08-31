@@ -150,6 +150,11 @@ Estamos afinando el motor que garantizará que nadie en Medellín vuelva a decir
 ## DATA DIAGRAM
 <img width="1076" height="900" alt="{83226A2A-C43F-4F72-B6FA-71B3FECA3FC7}" src="https://github.com/user-attachments/assets/aa75b0b0-df79-43c8-b40e-6dc313873851" />
 
+## Deployment
+
+<img width="1489" height="699" alt="Diagrama Despliegue jpg" src="https://github.com/user-attachments/assets/44cc8e3e-55af-4e37-896f-f28979263154" />
+
+
 
 
 
