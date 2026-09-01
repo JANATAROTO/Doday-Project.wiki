@@ -42,6 +42,6 @@
 
 | Integrante | What work did you complete last week? (26/08 - 01/09) | Are you facing any problem or issues? (26/08 - 01/09) | What have you planned for this week? (02/09 - 07/09) |
 |---|---|---|---|
-| **Samuel Aguilar** |  |  |  |
+| **Samuel Aguilar** |Polished and finalized the implementation for REQ-16 (Save Event Favorites) and REQ-17 (View Saved Favorites). Additionally, provided a development progress update to project management.  | None at the moment. Development is proceeding smoothly without any blockers. |  Focus on finalizing all remaining sprint tasks and preparing the deliverables for the upcoming sprint presentation.|
 | **Sebastian Martinez** | I continued with the implementation of REQ-18 and the development of  Deliverable 2 | I still haven't figured out how to share a link from a local server, or simply get the hyperlink to use in an incognito window or something like that. | I am going to dedicate myself to finding a comprehensive solution that resolves this problem. |
 | **Juan Felipe Martinez** |Updated the search templates to display a functional "Clear Filters" button (REQ-20), implemented the Free Admission Filter logic (REQ-22), and worked on finalizing the Sprint 2 deliverable documentation.  | Just a minor glitch where the URL parameters didn't clear immediately on the first click, but it was resolved quickly during testing. | Finish the ongoing implementation of REQ-15 (External Navigation Link) to route users to Google Maps, and start pulling new tasks from the next sprint backlog. |
