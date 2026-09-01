@@ -145,7 +145,8 @@ Estamos afinando el motor que garantizará que nadie en Medellín vuelva a decir
 
 ## COMPONENT DIAGRAM 
 
-<img width="1720" height="907" alt="UML-Doday (2)" src="https://github.com/user-attachments/assets/45cd6f23-fa01-48e0-b899-f8cea7709b00" />
+<img width="1403" height="712" alt="UML-Doday" src="https://github.com/user-attachments/assets/54a2961c-e5d5-480b-a7dd-0db4a178ca88" />
+
 
 ## DATA DIAGRAM
 <img width="1076" height="900" alt="{83226A2A-C43F-4F72-B6FA-71B3FECA3FC7}" src="https://github.com/user-attachments/assets/aa75b0b0-df79-43c8-b40e-6dc313873851" />
