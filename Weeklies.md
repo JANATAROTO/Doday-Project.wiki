@@ -44,4 +44,4 @@
 |---|---|---|---|
 | **Samuel Aguilar** |  |  |  |
 | **Sebastian Martinez** | I continued with the implementation of REQ-18 and the development of  Deliverable 2 | I still haven't figured out how to share a link from a local server, or simply get the hyperlink to use in an incognito window or something like that. | I am going to dedicate myself to finding a comprehensive solution that resolves this problem. |
-| **Juan Felipe Martinez** |  |  |  |
+| **Juan Felipe Martinez** |Updated the search templates to display a functional "Clear Filters" button (REQ-20), implemented the Free Admission Filter logic (REQ-22), and worked on finalizing the Sprint 2 deliverable documentation.  | Just a minor glitch where the URL parameters didn't clear immediately on the first click, but it was resolved quickly during testing. | Finish the ongoing implementation of REQ-15 (External Navigation Link) to route users to Google Maps, and start pulling new tasks from the next sprint backlog. |
