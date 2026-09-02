@@ -244,7 +244,7 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 ### 2.1. [Screen name, e.g., Event Search & Map View]
 
-![Screen 1](./images/mockup-1.png)
+<img width="960" height="730" alt="image" src="https://github.com/user-attachments/assets/071667f0-0ab8-42ec-818d-72cd2e1c346d" />
 
 - **What:** [main content groups shown]
 - **Where:** [how the information is structured/laid out]
