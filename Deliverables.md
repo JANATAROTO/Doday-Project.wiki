@@ -226,8 +226,6 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 ### 1.3. Data Model
 
-<!-- Modelo relacional (RDS) en draw.io/GenMyModel, notación estándar de bases de datos relacionales. -->
-
 ![Data Model](./images/data-model.png)
 
 **Component ownership:**
