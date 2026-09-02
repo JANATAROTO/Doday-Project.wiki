@@ -196,7 +196,7 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 ## 1. Architecture & Data
 
-### 1.1. Deployment Diagram
+### 1.1. Deployment Diagram (Ctrl + for zoom) 
 
 ![Deployment Diagram](./images/deployment-diagram.png)
 
@@ -212,7 +212,7 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 | Database | SQLite3 | — | Stores Event, Category, Accommodation and User (django.contrib.auth). |
 | External service | Google Distance Matrix API | — | Calculates transit distance/time between accommodation and event. |
 
-### 1.2. Component Diagram
+### 1.2. Component Diagram (Ctrl + for zoom) 
 
 ![Component Diagram](./images/component-diagram.png)
 
@@ -224,7 +224,7 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 | Search | Keyword search, category filtering, date range filtering, free-admission filter, reset filters. Covers REQ-07, REQ-11, REQ-19, REQ-20, REQ-22. | Events (queries the event catalog). |
 | Navigation | Captures accommodation location input and calculates routes/distance to the event. Covers REQ-01, REQ-03. | Google Distance Matrix API (external), Events (destination coordinates). |
 
-### 1.3. Data Model
+### 1.3. Data Model  (Ctrl + for zoom) 
 
 ![Data Model](./images/data-model.png)
 
@@ -232,9 +232,6 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 ## 2. Mockups
 
-<!-- Wireframes/mockups de las vistas que cubren los requerimientos del Sprint 2. Cada vista
-     debe responder implícitamente: Qué (grupos de contenido), Dónde (estructura de la
-     información), Cómo (interacción básica de la interfaz). -->
 
 ### 2.1. [Screen photos]
 
