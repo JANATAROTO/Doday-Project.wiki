@@ -228,9 +228,15 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 <!-- Modelo relacional (RDS) en draw.io/GenMyModel, notación estándar de bases de datos relacionales. -->
 
-<img width="1310" height="858" alt="image" src="https://github.com/user-attachments/assets/9bf4e7fa-57db-42b0-946d-e7684a3bed97" />
+![Data Model](./images/data-model.png)
 
-[Optional: brief notes on key entities, relationships, or constraints not obvious from the diagram.]
+**Component ownership:**
+- **Events** owns/writes `Event` and `Category`.
+- **Navigation** owns/writes `Accommodation` (REQ-01 location input, REQ-03 transit estimate).
+- **Search** has no table of its own — it only queries/filters `Event` (REQ-07, REQ-11, REQ-19, REQ-20, REQ-22).
+- **User** is shared: it's Django's built-in `auth.User` model, referenced by `Event.organizer` and `Accommodation.user`, not owned by any single component.
+
+> ⚠️ Pending: REQ-12 (Create an Account) touches `User` but isn't covered by any component in the Component Diagram yet. Consider adding an Accounts/Auth component in a future iteration, or explicitly note it's handled by Django's built-in auth.
 
 ---
 
