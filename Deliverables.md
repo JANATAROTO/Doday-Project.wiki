@@ -244,7 +244,9 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 <img width="960" height="730" alt="image" src="https://github.com/user-attachments/assets/071667f0-0ab8-42ec-818d-72cd2e1c346d" />
 
-- **What:** [main content groups shown]
+- **What:** 
+The image displays events for which you can view details by clicking on them; you can also filter the list by keywords, category, or date range.
+In the top-right corner, you can see a logged-in user who has the option to save events to a "favorites" section.
 - **Where:** [how the information is structured/laid out]
 - **How:** [key interactions available to the user]
 - **Related requirement(s):** [REQ-XX, REQ-XX]
