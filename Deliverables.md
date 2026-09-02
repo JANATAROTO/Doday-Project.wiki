@@ -228,14 +228,6 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 ![Data Model](./images/data-model.png)
 
-**Component ownership:**
-- **Events** owns/writes `Event` and `Category`.
-- **Navigation** owns/writes `Accommodation` (REQ-01 location input, REQ-03 transit estimate).
-- **Search** has no table of its own — it only queries/filters `Event` (REQ-07, REQ-11, REQ-19, REQ-20, REQ-22).
-- **User** is shared: it's Django's built-in `auth.User` model, referenced by `Event.organizer` and `Accommodation.user`, not owned by any single component.
-
-> ⚠️ Pending: REQ-12 (Create an Account) touches `User` but isn't covered by any component in the Component Diagram yet. Consider adding an Accounts/Auth component in a future iteration, or explicitly note it's handled by Django's built-in auth.
-
 ---
 
 ## 2. Mockups
