@@ -180,3 +180,142 @@ Our team manages software requirements and development tasks using GitHub Projec
 * **What should we stop doing (Process Problems & Bottlenecks)?**
   * Postponing Wiki documentation updates until right before deliverable deadlines.
   * Discussing non-MVP features (e.g., advanced user profiles) before completing core location search functionality.
+
+---
+
+# 📌 Deliverable 2: Solution design + Functionality preview
+
+<!--
+INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wiki):
+- Reemplaza cada placeholder [entre corchetes] con la información real del proyecto.
+- Los comentarios HTML como este no se muestran en la página renderizada, pero bórralos
+  cuando termines de llenar cada sección para dejar la wiki limpia.
+- Sube las imágenes de los diagramas/mockups a la wiki (arrastrándolas al editor de GitHub)
+  y luego referencia el nombre de archivo que GitHub les asigne.
+-->
+
+## 1. Architecture & Data
+
+### 1.1. Deployment Diagram
+
+<!-- Diagrama de despliegue en draw.io/GenMyModel, notación UML estricta. Debe mostrar nodos
+     de hardware/software/red y, para cada nodo, las tecnologías (nombre + versión) usadas. -->
+
+![Deployment Diagram](./images/deployment-diagram.png)
+
+**Nodes and technologies:**
+
+| Node | Technology | Version | Description |
+| :--- | :--- | :--- | :--- |
+| [e.g., Client Browser] | [e.g., HTML5 / CSS3 / JavaScript] | [version] | [short description] |
+| [e.g., Web/App Server] | [e.g., Django] | [version] | [short description] |
+| [e.g., Database Server] | [e.g., PostgreSQL + PostGIS] | [version] | [short description] |
+| [...] | [...] | [...] | [...] |
+
+### 1.2. Component Diagram
+
+<!-- Diagrama de componentes en draw.io/GenMyModel, notación UML estricta. Debe reflejar los
+     módulos de software y sus dependencias, con una descripción por módulo. -->
+
+![Component Diagram](./images/component-diagram.png)
+
+**Modules:**
+
+| Component | Description | Depends on |
+| :--- | :--- | :--- |
+| [e.g., Events Module] | [what it does] | [other components/services it needs] |
+| [...] | [...] | [...] |
+
+### 1.3. Data Model
+
+<!-- Modelo relacional (RDS) en draw.io/GenMyModel, notación estándar de bases de datos relacionales. -->
+
+![Data Model](./images/data-model.png)
+
+[Optional: brief notes on key entities, relationships, or constraints not obvious from the diagram.]
+
+---
+
+## 2. Mockups
+
+<!-- Wireframes/mockups de las vistas que cubren los requerimientos del Sprint 2. Cada vista
+     debe responder implícitamente: Qué (grupos de contenido), Dónde (estructura de la
+     información), Cómo (interacción básica de la interfaz). -->
+
+### 2.1. [Screen name, e.g., Event Search & Map View]
+
+![Screen 1](./images/mockup-1.png)
+
+- **What:** [main content groups shown]
+- **Where:** [how the information is structured/laid out]
+- **How:** [key interactions available to the user]
+- **Related requirement(s):** [REQ-XX, REQ-XX]
+
+### 2.2. [Screen name]
+
+![Screen 2](./images/mockup-2.png)
+
+- **What:** [...]
+- **Where:** [...]
+- **How:** [...]
+- **Related requirement(s):** [REQ-XX]
+
+<!-- Duplicate the block above for each additional screen/view. -->
+
+---
+
+## 3. Repository
+
+- **GitHub Repository:** https://github.com/JANATAROTO/Doday-Project
+- [ ] Commits from every team member, with clear and descriptive messages.
+- [ ] `requirements.txt` lists all libraries needed to run the project.
+- [ ] `README.md` includes step-by-step run instructions with any required commands/parameters.
+
+---
+
+## 4. Video
+
+- **Video Link:** [https://youtu.be/...]
+- **Duration:** [mm:ss] (must be between 00:04:00 and 00:05:00)
+- **Team Members Present:** [names]
+
+### Video Agenda Breakdown
+
+1. **Pitch** (by one member) — team, project name, problem, solution, where you are/where you're going. **[00:01:00]**
+2. **Requirements explanation** (not read verbatim) for this delivery. **[00:02:00]**
+3. **Evidence of compliance** with the requirements planned for this iteration. **[00:02:00]**
+
+---
+
+## 5. Project Management
+
+### 5.1. Weekly Meetings
+
+| Week | Member | What did you do last week? | What will you do this week? | Obstacles? |
+| :--- | :--- | :--- | :--- | :--- |
+| [Week N] | [Name] | [...] | [...] | [...] |
+| [Week N] | [Name] | [...] | [...] | [...] |
+
+### 5.2. Sprint 2 Retrospective
+
+- **What should we continue to do (Best Practices)?**
+  - [...]
+
+- **What should we start doing (Process Improvements)?**
+  - [...]
+
+- **What should we stop doing (Process Problems & Bottlenecks)?**
+  - [...]
+
+### 5.3. Class Assignments
+
+| Assignment | Link/Summary |
+| :--- | :--- |
+| [Assignment name] | [link or short description] |
+
+### 5.4. Requirements Status
+
+| Requirement ID | Name | Status | Sprint | Responsible |
+| :--- | :--- | :--- | :--- | :--- |
+| REQ-XX | [Name] | [To Do / In Progress / Done] | [Sprint N] | [Name] |
+| REQ-XX | [Name] | [To Do / In Progress / Done] | [Sprint N] | [Name] |
