@@ -236,27 +236,13 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
      debe responder implícitamente: Qué (grupos de contenido), Dónde (estructura de la
      información), Cómo (interacción básica de la interfaz). -->
 
-### 2.1. [Screen name, e.g., Event Search & Map View]
+### 2.1. [Screen photos]
 
 <img width="960" height="730" alt="image" src="https://github.com/user-attachments/assets/071667f0-0ab8-42ec-818d-72cd2e1c346d" />
 
-- **What:** 
-The image displays events for which you can view details by clicking on them; you can also filter the list by keywords, category, or date range.
-In the top-right corner, you can see a logged-in user who has the option to save events to a "favorites" section.
-- **Where:** [how the information is structured/laid out]
-- **How:** [key interactions available to the user]
-- **Related requirement(s):** [REQ-XX, REQ-XX]
+<img width="949" height="893" alt="Captura de pantalla 2026-09-01 202657" src="https://github.com/user-attachments/assets/15449806-8754-4bee-9528-2fc4ae77d70b" />
 
-### 2.2. [Screen name]
-
-![Screen 2](./images/mockup-2.png)
-
-- **What:** [...]
-- **Where:** [...]
-- **How:** [...]
-- **Related requirement(s):** [REQ-XX]
-
-<!-- Duplicate the block above for each additional screen/view. -->
+<img width="954" height="544" alt="Captura de pantalla 2026-09-01 202709" src="https://github.com/user-attachments/assets/b5fd7e13-cd44-401e-ade0-f061d516f63f" />
 
 ---
 
