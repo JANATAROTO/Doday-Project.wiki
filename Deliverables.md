@@ -230,7 +230,7 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 <!-- Modelo relacional (RDS) en draw.io/GenMyModel, notación estándar de bases de datos relacionales. -->
 
-![Data Model](./images/data-model.png)
+<img width="1310" height="858" alt="image" src="https://github.com/user-attachments/assets/9bf4e7fa-57db-42b0-946d-e7684a3bed97" />
 
 [Optional: brief notes on key entities, relationships, or constraints not obvious from the diagram.]
 
