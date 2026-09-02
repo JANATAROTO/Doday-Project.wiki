@@ -296,10 +296,7 @@ The keyword-based event filter searches for the word in the event title or descr
 
 ### 5.1. Weekly Meetings
 
-| Week | Member | What did you do last week? | What will you do this week? | Obstacles? |
-| :--- | :--- | :--- | :--- | :--- |
-| [Week N] | [Name] | [...] | [...] | [...] |
-| [Week N] | [Name] | [...] | [...] | [...] |
+https://github.com/JANATAROTO/Doday-Project/wiki/Weeklies
 
 ### 5.2. Sprint 2 Retrospective
 
@@ -314,13 +311,8 @@ The keyword-based event filter searches for the word in the event title or descr
 
 ### 5.3. Class Assignments
 
-| Assignment | Link/Summary |
-| :--- | :--- |
-| [Assignment name] | [link or short description] |
+https://github.com/JANATAROTO/Doday-Project/wiki/Activities
 
 ### 5.4. Requirements Status
 
-| Requirement ID | Name | Status | Sprint | Responsible |
-| :--- | :--- | :--- | :--- | :--- |
-| REQ-XX | [Name] | [To Do / In Progress / Done] | [Sprint N] | [Name] |
-| REQ-XX | [Name] | [To Do / In Progress / Done] | [Sprint N] | [Name] |
+https://github.com/users/JANATAROTO/projects/2/views/1
