@@ -253,6 +253,14 @@ The filtering section is displayed, allowing you to filter by keywords, event ty
 
 <img width="957" height="569" alt="image" src="https://github.com/user-attachments/assets/becf8dc8-46af-49cd-ac56-0e467cef8e47" />
 
+## photo 5
+
+<img width="1024" height="964" alt="imagen" src="https://github.com/user-attachments/assets/8da6a00c-2255-4ed4-b193-b41f0133b8a8" />
+
+## photo 6 
+
+<img width="1024" height="609" alt="imagen" src="https://github.com/user-attachments/assets/a63fd9c5-0cbd-41be-9306-9b44e2f1e27c" />
+
 ---
 
 ## 3. Repository
