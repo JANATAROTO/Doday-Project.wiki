@@ -239,19 +239,20 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 ### 2.1. [Screen photos]
 
 
-#photo 1
+##photo 1
 
 <img width="960" height="730" alt="image" src="https://github.com/user-attachments/assets/071667f0-0ab8-42ec-818d-72cd2e1c346d" />
 
-#photo 2
+The filtering section is displayed, allowing you to filter by keywords, event type, or date range. In the top right corner is the favorites section, where the events are located.
+##photo 2
 
 <img width="949" height="893" alt="Captura de pantalla 2026-09-01 202657" src="https://github.com/user-attachments/assets/15449806-8754-4bee-9528-2fc4ae77d70b" />
 
-#photo 3
+##photo 3
 
 <img width="954" height="544" alt="Captura de pantalla 2026-09-01 202709" src="https://github.com/user-attachments/assets/b5fd7e13-cd44-401e-ade0-f061d516f63f" />
 
-#photo 4
+##photo 4
 
 <img width="957" height="569" alt="image" src="https://github.com/user-attachments/assets/becf8dc8-46af-49cd-ac56-0e467cef8e47" />
 
