@@ -280,9 +280,8 @@ The keyword-based event filter searches for the word in the event title or descr
 
 ## 4. Video
 
-- **Video Link:** [https://youtu.be/...]
-- **Duration:** [mm:ss] (must be between 00:04:00 and 00:05:00)
-- **Team Members Present:** [names]
+- **Video Link:** https://youtu.be/IoefEPDVPvg
+- **Duration:** 5:00 
 
 ### Video Agenda Breakdown
 
