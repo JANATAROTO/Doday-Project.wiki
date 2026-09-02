@@ -198,24 +198,21 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 ### 1.1. Deployment Diagram
 
-<!-- Diagrama de despliegue en draw.io/GenMyModel, notación UML estricta. Debe mostrar nodos
-     de hardware/software/red y, para cada nodo, las tecnologías (nombre + versión) usadas. -->
-
 ![Deployment Diagram](./images/deployment-diagram.png)
 
 **Nodes and technologies:**
 
 | Node | Technology | Version | Description |
 | :--- | :--- | :--- | :--- |
-| [e.g., Client Browser] | [e.g., HTML5 / CSS3 / JavaScript] | [version] | [short description] |
-| [e.g., Web/App Server] | [e.g., Django] | [version] | [short description] |
-| [e.g., Database Server] | [e.g., PostgreSQL + PostGIS] | [version] | [short description] |
-| [...] | [...] | [...] | [...] |
+| Client device (PC / Mobile) | HTML5 / CSS3 / Django Templates | — | Browser rendering the responsive web UI. |
+| Server (hosting TBD) | Linux | — | Execution environment for the Django app. |
+| Server | Python | 3.10 | Runtime language. |
+| Server | Django | 6.1 | Web framework (MTV). Hosts the apps: events, search, navigation. |
+| Server | requests | (per requirements.txt) | HTTP client used to call the Google Distance Matrix API. |
+| Database | SQLite3 | — | Stores Event, Category, Accommodation and User (django.contrib.auth). |
+| External service | Google Distance Matrix API | — | Calculates transit distance/time between accommodation and event. |
 
 ### 1.2. Component Diagram
-
-<!-- Diagrama de componentes en draw.io/GenMyModel, notación UML estricta. Debe reflejar los
-     módulos de software y sus dependencias, con una descripción por módulo. -->
 
 ![Component Diagram](./images/component-diagram.png)
 
@@ -223,8 +220,9 @@ INSTRUCCIONES (borrar todo este bloque de comentarios antes de publicar en la Wi
 
 | Component | Description | Depends on |
 | :--- | :--- | :--- |
-| [e.g., Events Module] | [what it does] | [other components/services it needs] |
-| [...] | [...] | [...] |
+| Events | Core module: create/edit/delete events, event detail info, save/view favorites, share event link, external ticketing link. Covers REQ-02, REQ-04, REQ-05, REQ-06, REQ-16, REQ-17, REQ-18, REQ-21. | Navigation (REQ-15 external navigation link), SQLite3 database. |
+| Search | Keyword search, category filtering, date range filtering, free-admission filter, reset filters. Covers REQ-07, REQ-11, REQ-19, REQ-20, REQ-22. | Events (queries the event catalog). |
+| Navigation | Captures accommodation location input and calculates routes/distance to the event. Covers REQ-01, REQ-03. | Google Distance Matrix API (external), Events (destination coordinates). |
 
 ### 1.3. Data Model
 
