@@ -50,6 +50,6 @@
 
 | Integrante | What work did you complete last week? (02/09 - 09/09) | Are you facing any problem or issues? (02/09 - 09/09) | What have you planned for this week? (09/09 - 15/09) |
 |---|---|---|---|
-| **Samuel Aguilar** |  |  |  |
+| **Samuel Aguilar** |Identified and selected the Google Distance Matrix API for the project and conducted the first successful map integration test. Prepared the sprint presentation and proactively selected initial requirements to get a head start on the next sprint. | None at the moment. The initial map testing went smoothly without any setbacks. |Establish and fully outline all the requirements and tasks for the upcoming sprint.  |
 | **Sebastian Martinez** |  |  |  |
 | **Juan Felipe Martinez** |  |  |  |
