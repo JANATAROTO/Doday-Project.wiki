@@ -52,7 +52,7 @@
 |---|---|---|---|
 | **Samuel Aguilar** |Identified and selected the Google Distance Matrix API for the project and conducted the first successful map integration test. Prepared the sprint presentation and proactively selected initial requirements to get a head start on the next sprint. | None at the moment. The initial map testing went smoothly without any setbacks. |Establish and fully outline all the requirements and tasks for the upcoming sprint.  |
 | **Sebastian Martinez** | I complete REQ-18 to share the event link | I didn't encounter any problems at all | select new requirements for Sprint 3 |
-| **Juan Felipe Martinez** |  |  |  |
+| **Juan Felipe Martinez** | Completed the implementation and testing for REQ-15 (External Navigation Link) and REQ-22 (Free Admission Filter). Additionally, integrated OpenRouteService (ORS) API for calculating real-time routes and travel duration between user accommodations and events without relying on paid APIs. |Encountered an initial environment issue with Django version constraints during test suite configuration, which was resolved by standardizing the requirements setup.  | Merge feature branch into main repository, verify feature stability with the team, and establish the requirement scope for Sprint 3. |
 
 # Weekly Report 9 (08/09 - 14/09)
 
@@ -60,4 +60,4 @@
 |---|---|---|---|
 | **Samuel Aguilar** |Defined and assigned my specific development requirements for Sprint 3 within the backlog. Initiated the development phase for REQ-9. Additionally, participated in planning sessions focused on improving the overall aesthetics and user interface of the application. | None at the moment. The transition into Sprint 3 and the start of new development tasks are proceeding without any blockers.|Implement the planned visual and aesthetic changes to the application to enhance the user experience, while continuing the development of my assigned Sprint 3 requirements.|
 | **Sebastian Martinez** | I managed to fix requirement 21; events are now sent to a ticketing page specific to that event, rather than a general one. I selected my requirements for the next sprint. | From now on, events must be real in order to use the ticketing function. Apart from that detail, I didn't encounter any problems. | start developing the requirements for Sprint 3 |
-| **Juan Felipe Martinez** |  |  |  |
+| **Juan Felipe Martinez** | Successfully finalized and integrated the completed feature set into the main codebase. Participated in team planning sessions to outline, define, and assign the technical requirements for Sprint 3. | None. All previously assigned features are stable, and the task breakdown for the next sprint is clearly defined. | Start the active development phase for the newly assigned features and write the corresponding tests to ensure platform stability. |
