@@ -48,7 +48,7 @@ Welcome to the official Wiki for the **Doday** project! This repository contains
 
 ## 📅 Project Status & Sprint Planning
 
-* **Current Phase:** Sprint 1 / Planning & Requirement Gathering
+* **Current Phase:** Sprint 3 
 * **Status:** In Progress 🟡
 
 ---
