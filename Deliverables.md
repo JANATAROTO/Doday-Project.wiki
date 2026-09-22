@@ -318,8 +318,7 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 
 ---
 
-
-#📌 Deliverable 2:
+# 📌 Deliverable 2:
 
 ## logo de la app
 
