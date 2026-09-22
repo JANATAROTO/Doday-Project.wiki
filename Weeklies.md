@@ -61,3 +61,12 @@
 | **Samuel Aguilar** |Defined and assigned my specific development requirements for Sprint 3 within the backlog. Initiated the development phase for REQ-9. Additionally, participated in planning sessions focused on improving the overall aesthetics and user interface of the application. | None at the moment. The transition into Sprint 3 and the start of new development tasks are proceeding without any blockers.|Implement the planned visual and aesthetic changes to the application to enhance the user experience, while continuing the development of my assigned Sprint 3 requirements.|
 | **Sebastian Martinez** | I managed to fix requirement 21; events are now sent to a ticketing page specific to that event, rather than a general one. I selected my requirements for the next sprint. | From now on, events must be real in order to use the ticketing function. Apart from that detail, I didn't encounter any problems. | start developing the requirements for Sprint 3 |
 | **Juan Felipe Martinez** | Successfully finalized and integrated the completed feature set into the main codebase. Participated in team planning sessions to outline, define, and assign the technical requirements for Sprint 3. | None. All previously assigned features are stable, and the task breakdown for the next sprint is clearly defined. | Start the active development phase for the newly assigned features and write the corresponding tests to ensure platform stability. |
+
+# Weekly Report 10 (15/09 - 22/09)
+
+| Integrante | What work did you complete last week? (15/09 - 22/09) | Are you facing any problem or issues? (15/09 - 22/09) | What have you planned for this week? (23/09- 29/09) |
+|---|---|---|---|
+| **Samuel Aguilar** | | | |
+| **Sebastian Martinez** | | | |
+| **Juan Felipe Martinez** |Defined the specific technical requirements assigned for this sprint and successfully initiated the active development phase for the first feature. |None. Development is progressing smoothly without any technical blockers or difficulties. |Finalize the development and integration of the remaining assigned requirements to complete the sprint scope.|
+
