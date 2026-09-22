@@ -316,9 +316,7 @@ https://github.com/JANATAROTO/Doday-Project/wiki/Activities
 
 https://github.com/users/JANATAROTO/projects/2/views/1
 
-
-
-***
+---
 
 
 #📌 Deliverable 2:
