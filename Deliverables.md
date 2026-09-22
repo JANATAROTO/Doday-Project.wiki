@@ -332,3 +332,7 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 ### Component Diagram 
 
 ### DATA MODEL
+
+## EVALUACION DE UX
+
+https://docs.google.com/spreadsheets/d/1TDkKvTTqSL3f4c8Gp99jQ1FBGy9xv1wI/edit?usp=sharing&ouid=100604229554280686394&rtpof=true&sd=true
