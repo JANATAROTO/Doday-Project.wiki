@@ -67,6 +67,6 @@
 | Integrante | What work did you complete last week? (15/09 - 22/09) | Are you facing any problem or issues? (15/09 - 22/09) | What have you planned for this week? (23/09- 29/09) |
 |---|---|---|---|
 | **Samuel Aguilar**|Progressed with the development and testing of my assigned requirements. Additionally, defined new views for the application to make the user interface more intuitive and enhance the overall visual perception. | None at the moment. Development and testing are proceeding smoothly without any blockers. |Implement the newly defined views into the application to improve the user experience, and continue finalizing the development of my assigned tasks for the current sprint.  |
-| **Sebastian Martinez** | | | |
+| **Sebastian Martinez** | I am continuing with the implementation of requirement 08, since a primary location needs to be assigned to the user. |I haven't encountered any problems yet. | finish REQ-08 and continue with the other two I have assigned |
 | **Juan Felipe Martinez** |Defined the specific technical requirements assigned for this sprint and successfully initiated the active development phase for the first feature. |None. Development is progressing smoothly without any technical blockers or difficulties. |Finalize the development and integration of the remaining assigned requirements to complete the sprint scope.|
 
