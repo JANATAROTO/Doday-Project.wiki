@@ -322,8 +322,7 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 
 ## logo de la app
 
-<img width="1408" height="768" alt="Gemini_Generated_Image_fvqbwvfvqbwvfvqb" src="https://github.com/user-attachments/assets/b0b805b9-c19e-45a4-b7a5-14840d484f27" />
-
+<img width="1408" height="768" alt="Gemini_Generated_Image_pfu5tqpfu5tqpfu5" src="https://github.com/user-attachments/assets/cfe0d279-e8e0-441b-af81-6dda806e2c6e" />
 
 ## diagramas actualizados
 
