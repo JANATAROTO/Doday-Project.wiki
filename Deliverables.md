@@ -315,3 +315,13 @@ https://github.com/JANATAROTO/Doday-Project/wiki/Activities
 ### 5.4. Requirements Status
 
 https://github.com/users/JANATAROTO/projects/2/views/1
+
+
+
+
+# deliberable 3
+
+## logo de la app
+
+<img width="1408" height="768" alt="Gemini_Generated_Image_fvqbwvfvqbwvfvqb" src="https://github.com/user-attachments/assets/b0b805b9-c19e-45a4-b7a5-14840d484f27" />
+
