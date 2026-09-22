@@ -328,9 +328,21 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 
 ### Deployment Diagram
 
-### Component Diagram 
+![Deployment Diagram (Sprint 3)](./images/deployment-diagram-sprint3.png)
+
+Cambios respecto al Entregable 2: **OpenRouteService (ORS)** reemplaza a Google Distance Matrix para REQ-03 (ya en `main`), se agrega **Google Maps JavaScript API** del lado del cliente para el mapa interactivo (REQ-09/REQ-10, en desarrollo este sprint), y la caja de `apps` ahora muestra los 3 modulos reales del codigo (events, search, navigation).
+
+### Component Diagram
+
+![Component Diagram (Sprint 3)](./images/component-diagram-sprint3.png)
+
+En dorado: los requisitos nuevos de este sprint (REQ-08, REQ-09, REQ-10, REQ-14, REQ-23). REQ-15 se corrigio de Navigation a **Events** (asi quedo implementado realmente: `Event.google_maps_url`). Se agrego la dependencia **Search -> Navigation**, nueva este sprint: Search necesita la ubicacion del alojamiento (Navigation) para calcular el radio de busqueda (REQ-08) y el orden por proximidad (REQ-14).
 
 ### DATA MODEL
+
+![Data Model (Sprint 3)](./images/data-model-sprint3.png)
+
+Se agrego la columna `ticket_url` a `Event` (RF21, ya en `main`). No se necesitan tablas nuevas para REQ-08/09/10/14/23 — todas leen columnas que ya existian (`latitude`/`longitude` de Event y Accommodation, `date_time`/`end_date` de Event); REQ-23 (badges en tiempo real) se calcula al momento de renderizar, no se guarda en la base de datos.
 
 ## EVALUACION DE UX
 
