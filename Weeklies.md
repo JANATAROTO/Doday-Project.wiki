@@ -77,3 +77,12 @@
 | **Samuel Aguilar**| Advanced the development of REQ-9 and REQ-10, making significant progress on their implementation.|None at the moment. Development progressed smoothly without any issues or blockers.  |Polish and refine REQ-9 and REQ-10 to ensure they are fully functional, optimized, and ready for final integration.  |
 | **Sebastian Martinez** |  | ||
 | **Juan Felipe Martinez** | | ||
+
+# Weekly Report 12 
+
+| Integrante | What work did you complete last week?  | Are you facing any problem or issues?  | What have you planned for this week?  |
+|---|---|---|---|
+| **Samuel Aguilar**| |  |  |
+| **Sebastian Martinez** |  | ||
+| **Juan Felipe Martinez** | | ||
+
