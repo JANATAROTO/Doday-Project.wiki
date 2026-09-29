@@ -70,3 +70,10 @@
 | **Sebastian Martinez** | I am continuing with the implementation of requirement 08, since a primary location needs to be assigned to the user. |I haven't encountered any problems yet. | finish REQ-08 and continue with the other two I have assigned |
 | **Juan Felipe Martinez** |Defined the specific technical requirements assigned for this sprint and successfully initiated the active development phase for the first feature. |None. Development is progressing smoothly without any technical blockers or difficulties. |Finalize the development and integration of the remaining assigned requirements to complete the sprint scope.|
 
+# Weekly Report 11 (23/09 - 28/09)
+
+| Integrante | What work did you complete last week? (23/09 - 28/09) | Are you facing any problem or issues? (23/09 - 28/09) | What have you planned for this week? (29/09- 05/10) |
+|---|---|---|---|
+| **Samuel Aguilar**| Advanced the development of REQ-9 and REQ-10, making significant progress on their implementation.|None at the moment. Development progressed smoothly without any issues or blockers.  |Polish and refine REQ-9 and REQ-10 to ensure they are fully functional, optimized, and ready for final integration.  |
+| **Sebastian Martinez** |  | ||
+| **Juan Felipe Martinez** | | ||
