@@ -76,7 +76,7 @@
 |---|---|---|---|
 | **Samuel Aguilar**| Advanced the development of REQ-9 and REQ-10, making significant progress on their implementation.|None at the moment. Development progressed smoothly without any issues or blockers.  |Polish and refine REQ-9 and REQ-10 to ensure they are fully functional, optimized, and ready for final integration.  |
 | **Sebastian Martinez** |  | ||
-| **Juan Felipe Martinez** | | ||
+| **Juan Felipe Martinez** |Initiated the backend development for the external data synchronization feature, establishing the core logic required to fetch and process third-party event data. |None. The initial integration phase is proceeding smoothly without any technical blockers. |Continue advancing the development of the external synchronization logic, focusing on accurately parsing the incoming data and mapping it to our local database schema.|
 
 # Weekly Report 12 
 
