@@ -477,4 +477,18 @@ Evidencia de las reuniones (incluida la reunión con el Product Owner): <!-- peg
 
 ## 6. Sprint Review
 
+listado de los eventos con los filtros visibles:
+<img width="848" height="770" alt="Captura de pantalla 2026-10-13 005544" src="https://github.com/user-attachments/assets/556b55a6-3399-4ae3-99ca-1e92e5f9714a" />
+
+mapa con la tarjeta de marcador visible:
+<img width="803" height="464" alt="Captura de pantalla 2026-10-13 005517" src="https://github.com/user-attachments/assets/506b484a-03c3-4d52-bec8-18992ca88b36" />
+
+detalles de un evento con el mapa y su ruta:
+<img width="720" height="832" alt="Captura de pantalla 2026-10-13 005608" src="https://github.com/user-attachments/assets/8e395cd4-4d1e-4968-a8a1-e6f76915067f" />
+
+seccion my accomodation para la ubicacion del usuario:
+<img width="788" height="245" alt="Captura de pantalla 2026-10-13 005622" src="https://github.com/user-attachments/assets/24040fd0-44dd-4cda-b213-06c401b07e40" />
+
+
+
 Se realiza en clase: pitch de un integrante y demostración de los requisitos de mayor valor del sprint.
