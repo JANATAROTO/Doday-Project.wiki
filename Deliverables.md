@@ -328,11 +328,12 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 
 **Cambios respecto al Entregable 2**
 
-- **OpenRouteService (ORS)** reemplaza a Google Distance Matrix para calcular distancia y tiempo de tránsito y la ruta hacia el evento (REQ-03). Se consume desde el servidor Django con la variable de entorno `ORS_API_KEY`.
+- **OpenRouteService (ORS)** reemplaza a Google Distance Matrix: el servicio de *Directions* calcula distancia, tiempo y ruta hacia el evento (REQ-03) y el de *Geocoding* convierte la dirección del alojamiento en coordenadas (REQ-01). Se consume desde el servidor Django con la variable de entorno `ORS_API_KEY`.
 - Se agrega **Google Maps JavaScript API**, consumida del lado del cliente (navegador), para el mapa interactivo de eventos con marcadores y tarjeta de resumen (REQ-09 y REQ-10). Se configura con `GOOGLE_MAPS_API_KEY`.
 - Se agrega la **API de Ticketmaster (Discovery)** para sincronizar eventos externos (REQ-13) mediante el comando de gestión `sync_external_events`, con la variable `TICKETMASTER_API_KEY`.
 - La página de detalle del evento dibuja la ruta con **Leaflet** y teselas de Esri (REQ-03 y REQ-27).
 - La capa de aplicación Django ahora se muestra con sus 3 módulos reales: `events`, `search` y `navigation`.
+- El servidor requiere **Python 3.12 o superior** (Django 6.0 y `requests` 2.32), y el diagrama incluye el recuadro de variables de entorno que activa cada integración.
 
 ### 1.2. Component Diagram
 
@@ -340,9 +341,9 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 
 **Cambios respecto al Entregable 2**
 
-- En dorado se resaltan los requisitos de este sprint: REQ-08, REQ-09, REQ-10, REQ-14 y REQ-23.
+- En dorado se resaltan los requisitos de este sprint, ya integrados en `main`: REQ-08, REQ-09, REQ-10, REQ-13, REQ-14, REQ-23, REQ-26 y REQ-27. REQ-28 (quitar de favoritos) se agrega bajo Events.
 - **REQ-15** (enlace a Google Maps) se corrigió de Navigation a **Events**: quedó implementado como la propiedad `Event.google_maps_url`.
-- Nueva dependencia **Search → Navigation**: Search necesita la ubicación del alojamiento para el radio de búsqueda (REQ-08) y el orden por proximidad (REQ-14).
+- Dependencias entre módulos (flechas punteadas ①–④): Events → Search, Events → Navigation, **Search → Navigation** (Search usa la ubicación del alojamiento y el cálculo de distancia para el radio de búsqueda, REQ-08, y el orden por proximidad, REQ-14) y **Navigation → Search** (el mapa reutiliza los filtros).
 - **Navigation** concentra el mapa interactivo (REQ-09/10), la ruta de tránsito (REQ-03) y la validación de la frontera geográfica del alojamiento (REQ-26, configurable con `ACCOMMODATION_ALLOWED_BOUNDS`).
 - **Events** incluye el servicio de sincronización con Ticketmaster (REQ-13).
 - El mapa `/map/` reutiliza los filtros del módulo Search (`EventFilterForm` y `filter_events`), así que muestra exactamente los eventos que el catálogo listaría con los mismos filtros.
@@ -355,6 +356,8 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 
 - `Event.ticket_url` (enlace de boletería externa, REQ-21).
 - `Event.external_source` y `Event.external_id` (REQ-13): identifican el evento en la API de origen y evitan duplicados al sincronizar (el par se usa para deduplicación).
+- Restricción única condicional sobre (`external_source`, `external_id`) cuando `external_source` no está vacío: los eventos manuales no se ven afectados.
+- REQ-26 no agrega columnas: `Accommodation.clean()` valida `latitude`/`longitude` contra `ACCOMMODATION_ALLOWED_BOUNDS`.
 - No se necesitan tablas nuevas para REQ-08, 09, 10, 14, 23 ni 26: leen columnas existentes (`latitude`/`longitude` de Event y Accommodation, `date_time`/`end_date` de Event). Los badges de REQ-23 se calculan al renderizar y no se guardan en la base de datos.
 
 ## 2. Corporate Image
@@ -443,36 +446,9 @@ https://docs.google.com/spreadsheets/d/1TDkKvTTqSL3f4c8Gp99jQ1FBGy9xv1wI/edit?us
 
 ### 5.1. Backlog
 
-Tablero del proyecto: https://github.com/users/JANATAROTO/projects/2/views/1
+El backlog del producto (26 requisitos con responsable, estado, criterio de aceptación e issue asociado) se gestiona en el tablero del proyecto en GitHub:
 
-| Req. | Requisito y criterio de aceptación | Responsable | Estado | Issue |
-|---|---|---|---|---|
-| REQ-01 | **Location Input** — The system MUST capture the user's accommodation address or geographic location on the interactive map. | Sebastian Martinez | Done | [#3](https://github.com/JANATAROTO/Doday-Project/issues/3) |
-| REQ-02 | **Information of events** — The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data. | Sebastian Martinez | Done | [#2](https://github.com/JANATAROTO/Doday-Project/issues/2) |
-| REQ-03 | **Routes to the event** — The system MUST calculate and display estimated transit distance and travel time from the accommodation to the selected event. | Juan Felipe Martinez | Done | [#7](https://github.com/JANATAROTO/Doday-Project/issues/7) |
-| REQ-04 | **Create events** — The system COULD provide an administrative web interface to manually create custom local events. | Samuel Aguilar | Done | [#6](https://github.com/JANATAROTO/Doday-Project/issues/6) |
-| REQ-05 | **Edit events** — The system could allow authorized administrators to modify existing event details in the database. | Samuel Aguilar | Done | [#4](https://github.com/JANATAROTO/Doday-Project/issues/4) |
-| REQ-06 | **Delete events** — The system COULD allow authorized administrators to remove existing events from the system database. | Samuel Aguilar | Done | [#5](https://github.com/JANATAROTO/Doday-Project/issues/5) |
-| REQ-07 | **Date Range Filtering** — The system MUST filter events based on user-specified check-in and check-out stay dates. | Sebastian Martinez | Done | [#11](https://github.com/JANATAROTO/Doday-Project/issues/11) |
-| REQ-08 | **Search Radius Selector** — The system MUST filter events located within a user-defined distance radius in kilometers from the accommodation. | Sebastian Martinez | Done | [#29](https://github.com/JANATAROTO/Doday-Project/issues/29) |
-| REQ-09 | **Interactive Map Visualization** — The system MUST render an interactive web map displaying markers for all filtered events. | Samuel Aguilar | Done | [#25](https://github.com/JANATAROTO/Doday-Project/issues/25) |
-| REQ-10 | **Map Marker Interaction & Preview** — The system MUST allow users to interact with map markers to view quick event summary pop-up cards. | Samuel Aguilar | Done | [#26](https://github.com/JANATAROTO/Doday-Project/issues/26) |
-| REQ-11 | **Category Filtering** — The system must filter events according to user-selected cultural and leisure categories. | Juan Felipe Martinez | Done | [#12](https://github.com/JANATAROTO/Doday-Project/issues/12) |
-| REQ-12 | **Create an acount** — The system SHOULD allow users and cultural managers to register and create a personal account. | Juan Felipe Martinez | Done | [#8](https://github.com/JANATAROTO/Doday-Project/issues/8) |
-| REQ-13 | **External API Synchronization** — The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite). | Juan Felipe Martinez | Done | [#31](https://github.com/JANATAROTO/Doday-Project/issues/31) |
-| REQ-14 | **Event Proximity Sorting** — The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date. | Sebastian Martinez | Done | [#30](https://github.com/JANATAROTO/Doday-Project/issues/30) |
-| REQ-15 | **External Navigation Link** — The system MUST provide a direct link to open event coordinates in external web mapping tools. | Juan Felipe Martinez | Done | [#20](https://github.com/JANATAROTO/Doday-Project/issues/20) |
-| REQ-16 | **Save Event Favorites** — The system SHOULD allow authenticated or guest users to bookmark events into a temporary favorites list. | Samuel Aguilar | Done | [#13](https://github.com/JANATAROTO/Doday-Project/issues/13) |
-| REQ-17 | **View Saved Favorites** — The system SHOULD provide a dedicated interface panel to view and manage saved favorite events. | Samuel Aguilar | Done | [#14](https://github.com/JANATAROTO/Doday-Project/issues/14) |
-| REQ-18 | **Share event link** — The system SHOULD enable users to copy direct web URLs of specific event detail pages to share externally. | Sebastian Martinez | Done | [#16](https://github.com/JANATAROTO/Doday-Project/issues/16) |
-| REQ-19 | **Keyword Event Search** — The system SHOULD allow users to search events using text keywords matched against titles and descriptions. | Sebastian Martinez | Done | [#15](https://github.com/JANATAROTO/Doday-Project/issues/15) |
-| REQ-20 | **Reset Search Filters** — The system SHOULD provide a single control action to clear all active search filters and restore default parameters. | Juan Felipe Martinez | Done | [#18](https://github.com/JANATAROTO/Doday-Project/issues/18) |
-| REQ-21 | **External Ticketing Link** — The system MUST display direct web links to official external ticketing platforms for purchasing admission. | Sebastian Martinez | Done | [#17](https://github.com/JANATAROTO/Doday-Project/issues/17) |
-| REQ-22 | **Free Admission Filter** — The system COULD allow filtering events to display exclusively free-entry activities. | Juan Felipe Martinez | Done | [#19](https://github.com/JANATAROTO/Doday-Project/issues/19) |
-| REQ-23 | **Real-Time Event Badges** — The system COULD display visual badge indicators for real-time status such as "Happening Today" or "Free Entry". | Sebastian Martinez | Done | [#28](https://github.com/JANATAROTO/Doday-Project/issues/28) |
-| REQ-26 | **Geographical Boundary Validation** — The system SHOULD validate that input accommodation addresses fall within supported city service boundaries. | Juan Felipe Martinez | Done | [#32](https://github.com/JANATAROTO/Doday-Project/issues/32) |
-| REQ-27 | **Layout View Switcher** — The system COULD allow users to toggle UI layout modes between a split map/list view and a full-screen map view. | Juan Felipe Martinez | Done | [#33](https://github.com/JANATAROTO/Doday-Project/issues/33) |
-| REQ-28 | **Remove from favorites** — The system SHOULD allow authenticated or guest users to remove events into a temporary favorites list | Samuel Aguilar | Done | [#27](https://github.com/JANATAROTO/Doday-Project/issues/27) |
+https://github.com/users/JANATAROTO/projects/2/views/1
 
 ### 5.2. Weekly Meetings
 
