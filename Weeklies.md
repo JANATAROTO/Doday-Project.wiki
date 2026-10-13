@@ -82,7 +82,7 @@
 
 | Integrante | What work did you complete last week?  | Are you facing any problem or issues?  | What have you planned for this week?  |
 |---|---|---|---|
-| **Samuel Aguilar**| |  |  |
+| **Samuel Aguilar**| Completed REQ-9 and REQ-10: the interactive event map with Google Maps, markers and quick-summary pop-up cards, now connected to the search filters (keywords, dates, category, free events, radius and sorting by distance). Added automated tests for the map, fixed the event times shown on the pop-up cards, and merged my work into the main branch through a Pull Request. Also helped prepare the Deliverable 3 documentation in the wiki (updated diagrams and corporate image) and reviewed the team's integrated code in main. | None. The work was completed and integrated without any complications. | Present the Sprint Review in class, with the demo of my requirements working on the final version of main. Finish the Deliverable 3 pieces that are still pending (video, interface screenshots and meeting evidence) together with the team. |
 | **Sebastian Martinez** |  | ||
 | **Juan Felipe Martinez** | | ||
 
