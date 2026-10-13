@@ -455,6 +455,16 @@ https://github.com/users/JANATAROTO/projects/2/views/1
 Reportes semanales de cada integrante: https://github.com/JANATAROTO/Doday-Project/wiki/Weeklies
 
 Evidencia de las reuniones (incluida la reunión con el Product Owner): <!-- pegar aquí los enlaces o capturas -->
+<img width="1257" height="288" alt="Captura de pantalla 2026-10-13 002428" src="https://github.com/user-attachments/assets/948bd8f9-cf40-42f4-8a59-0ab3ce95ff02" />
+
+<img width="835" height="378" alt="Captura de pantalla 2026-10-13 002417" src="https://github.com/user-attachments/assets/e5273f5c-8fea-41d1-b79d-9f00a5d3695f" />
+
+<img width="1258" height="811" alt="Captura de pantalla 2026-10-13 001848" src="https://github.com/user-attachments/assets/e0199ccb-20f5-4f51-be8c-1014b827549e" />
+
+<img width="1013" height="351" alt="Captura de pantalla 2026-10-13 001023" src="https://github.com/user-attachments/assets/c8a381fa-c9cf-4a21-99a8-90852ed58a4d" />
+
+<img width="963" height="113" alt="Captura de pantalla 2026-10-13 000945" src="https://github.com/user-attachments/assets/a1349853-839d-4d29-a42a-26c765003d9e" />
+
 
 ### 5.3. Retrospective
 
