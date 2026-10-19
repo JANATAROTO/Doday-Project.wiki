@@ -86,10 +86,10 @@
 | **Sebastian Martinez** |  | ||
 | **Juan Felipe Martinez** | | ||
 
-# Weekly Report 13 
+# Weekly Report 13 (12/10 - 18/10)
 
-| Integrante | What work did you complete last week?  | Are you facing any problem or issues?  | What have you planned for this week?  |
+| Integrante | What work did you complete last week? (12/10 - 18/10) | Are you facing any problem or issues? (12/10 - 18/10) | What have you planned for this week? (19/10 - 25/10) |
 |---|---|---|---|
-| **Samuel Aguilar**| Presented my requirements (REQ-9, REQ-10 and REQ-28) in the Sprint 4. Completed the Deliverable 3 documentation in the wiki with updated diagrams. Planned Sprint 4: reviewed the backlog, took REQ-24 (Community Event Submission) and REQ-25 (Admin Submission Moderation) | None at the moment. The Sprint 3 work was integrated without complications and the Sprint 4 scope is clear. | Start Sprint 4 development: add the approval status to events with its migration, build the public event submission form (REQ-24) and then the moderation workflow for administrators (REQ-25), with automated tests. Update the README and diagrams so they match the final code. |
+| **Samuel Aguilar**| Presented my requirements (REQ-9, REQ-10 and REQ-28) in the Sprint 3 Review. Completed the Deliverable 3 documentation in the wiki with updated diagrams. Planned Sprint 4: reviewed the backlog, took REQ-24 (Community Event Submission) and REQ-25 (Admin Submission Moderation) | None at the moment. The Sprint 3 work was integrated without complications and the Sprint 4 scope is clear. | Start Sprint 4 development on 21/10: add the approval status to events with its migration and build the public event submission form (REQ-24), then test it on 23/10. Next week (26/10 - 01/11) integrate REQ-24 into main and build the moderation workflow for administrators (REQ-25). Update the README and diagrams so they match the final code. |
 | **Sebastian Martinez** |  | ||
 | **Juan Felipe Martinez** | | ||
