@@ -102,7 +102,7 @@
 | REQ-24 | The system COULD provide a public web form allowing local cultural managers to submit event proposals. | Could |
 | REQ-25 | The system COULD provide administrative workflows to approve or reject community-submitted events. | Could |
 | REQ-27 | The system COULD allow users to toggle UI layout modes between a split map/list view and a full-screen map view. | Could |
-
+| REQ-29 | The system could allow users to view the information present in each tab in a more organized way. | Could|
 # 🎙️ Pitch de Presentación - Doday
 
 ---
