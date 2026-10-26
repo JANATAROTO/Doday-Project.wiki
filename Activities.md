@@ -58,7 +58,7 @@
 | REQ-24 | Community Event Submission | Could |
 | REQ-25 | Admin Submission Moderation | Could |
 | REQ-27 | Layout View Switcher | Could |
-
+| REQ-29 | UI standardization | Could|
 ## 4 Requirements Specification (Using template)
 
 ### Must Have
