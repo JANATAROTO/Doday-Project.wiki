@@ -37,19 +37,19 @@ Welcome to the official Wiki for the **Doday** project! This repository contains
 
 ## 🛠️ Architecture & Tech Stack
 
-* **Backend & Web Framework:** Python & Django (MTV Architecture)
-* **Frontend:** Django Templates (HTML5, CSS3, JavaScript / Tailwind CSS)
-* **Database:** PostgreSQL + PostGIS (Geospatial extension for location queries)
-* **External APIs & Tools:**
-  * Maps & Geocoding: Mapbox API / Leaflet.js (OpenStreetMap)
-  * Event Data / Integrations: Internal B2B Event Management Portal (Custom Django Admin / Forms)
+* **Backend & Web Framework:** Python 3.12+ & Django 6.0 (MTV architecture), apps `events`, `search`, `navigation` and `analytics`
+* **Frontend:** Django Templates (HTML5, CSS3, JavaScript), bilingual interface (English / Spanish)
+* **Database:** SQLite
+* **Maps & Routes:** Google Maps JavaScript API (event map), Leaflet 1.9.4 + Esri tiles (event detail), OpenRouteService (routes and geocoding)
+* **Event data:** Ticketmaster Discovery API, staff-created events and community proposals with moderation
+* **Deployment:** AWS Academy (Amazon EC2)
 
 ---
 
 ## 📅 Project Status & Sprint Planning
 
-* **Current Phase:** Sprint 4 (final)
-* **Status:** In Progress 🟡
+* **Current Phase:** Sprint 4 (final) — Deliverable 4: PMV + Documentation
+* **Status:** All 30 requirements implemented 🟢
 
 ---
 
