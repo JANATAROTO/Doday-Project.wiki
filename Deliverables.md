@@ -501,45 +501,45 @@ Se realiza en clase: pitch de un integrante y demostración de los requisitos de
 
 ### 1.1. Product Vision Board Validation
 
-La validación compara cada elemento del [Product Vision Board](https://miro.com/app/board/uXjVH5kK3es=/) definido al inicio del proyecto con lo que entrega la versión final.
+This table compares each element of the [Product Vision Board](https://miro.com/app/board/uXjVH5kK3es=/) defined at the beginning of the project with what the final version delivers.
 
-| Elemento | Definición inicial | Nivel de logro | Evidencia |
+| Element | Initial Definition | Achievement Level | Evidence |
 |---|---|---|---|
-| **Vision** | Un servicio para turistas y viajeros en Medellín que les permita encontrar eventos culturales cerca de su alojamiento, con descubrimiento por ubicación, filtros por interés, acceso sin conexión e integración con el calendario. | **Alto (parcial en dos puntos)** | La app reúne los eventos de la ciudad, los filtra por ubicación del alojamiento, fechas, categoría y precio, y los muestra en un mapa. Se construyó como aplicación **web responsive** (no app nativa). El acceso sin conexión y la integración con el calendario no se implementaron (ver sección 6). |
-| **Target group** | Turistas nacionales e internacionales, residentes y negocios que quieren promocionar sus eventos. | **Alto** | Turistas: interfaz en inglés y ruta desde el alojamiento (REQ-01, REQ-03, REQ-29). Residentes: interfaz en español detectada por el navegador (REQ-29). Negocios y gestores culturales: formulario "Proponer un evento" con moderación (REQ-24, REQ-25). |
-| **Needs** | Problema: se pierde tiempo y experiencias por no conocer los eventos cercanos. Necesidad: una plataforma centralizada y geolocalizada. Beneficio: ahorro de tiempo, optimización de rutas y descubrimiento fácil. | **Alto** | Catálogo único con búsqueda y filtros (REQ-07, 08, 11, 14, 19, 20, 22), mapa interactivo (REQ-09, REQ-10), ruta y tiempo al evento (REQ-03), insignias "Hoy", "Esta semana" y "Gratis" (REQ-23). |
-| **Product** | Diseño limpio y fácil de usar, información importante del evento, rutas, enlace a Google Maps, favoritos, compartir, cuentas con correo, panel para que los organizadores creen, editen y borren eventos, panel de moderación; además notificaciones, mapas sin conexión, sincronización con calendario, reservas, códigos QR y descuentos. | **Alto en Must / Should, bajo en Could / Won't** | Implementados: REQ-02, 03, 04, 05, 06, 12, 15, 16, 17, 18, 21, 24, 25, 28, 29. No implementados: notificaciones, mapas sin conexión, calendario, reservas, QR y descuentos (estos tres últimos eran *Won't*). |
-| **Business Goals** | Búsqueda por coordenadas y fechas rápida y escalable; validar con usuarios reales; cumplir Scrum; poder registrarse al evento; integrar al menos una API externa; MVP funcional al final del semestre. | **Alto** | Filtros por radio y fechas (REQ-07, REQ-08). Tres APIs externas: OpenRouteService, Ticketmaster y Google Maps (REQ-01, 03, 09, 13). Cuatro sprints con backlog, weeklies y retrospectivas. Evaluación heurística de usabilidad (sección 3). El "registro al evento" se resolvió con el enlace a la boletería oficial (REQ-21), no con reservas propias. |
+| **Vision** | A service for tourists and travelers in Medellín to find local cultural events near their accommodation, with location-based discovery, mood/interest filters, offline access and calendar integration. | **High (partial on two points)** | The app brings the city's events together and filters them by accommodation location, dates, category and price, and shows them on a map. It was built as a **responsive web application** (not a native mobile app). Offline access and calendar integration were not implemented (see section 6). |
+| **Target group** | National and international tourists, residents, and businesses that want to promote their events. | **High** | Tourists: English interface and route from the accommodation (REQ-01, REQ-03, REQ-29). Residents: Spanish interface detected from the browser (REQ-29). Businesses and cultural managers: "Propose an event" form with moderation (REQ-24, REQ-25). |
+| **Needs** | Problem: people lose time and experiences because they do not know about nearby events. Need: a centralized, geolocated platform. Benefit: time savings, route optimization and easy discovery. | **High** | A single catalog with search and filters (REQ-07, 08, 11, 14, 19, 20, 22), an interactive map (REQ-09, REQ-10), route and travel time to the event (REQ-03), and "Today", "This week" and "Free" badges (REQ-23). |
+| **Product** | Clean and easy-to-use design, key event information, routes, Google Maps link, favorites, sharing, accounts with email, a panel for organizers to create, edit and delete events, a moderation panel; also notifications, offline maps, calendar sync, bookings, QR codes and discounts. | **High for Must / Should, low for Could / Won't** | Implemented: REQ-02, 03, 04, 05, 06, 12, 15, 16, 17, 18, 21, 24, 25, 28, 29. Not implemented: notifications, offline maps, calendar sync, bookings, QR codes and discounts (the last three were *Won't*). |
+| **Business Goals** | Fast and scalable coordinate-based search and date filters; validate with real users; follow Scrum; be able to register for the event; integrate at least one external API; a working MVP by the end of the semester. | **High** | Radius and date filters (REQ-07, REQ-08). Three external APIs: OpenRouteService, Ticketmaster and Google Maps (REQ-01, 03, 09, 13). Four sprints with backlog, weekly reports and retrospectives. Heuristic usability evaluation (section 3). "Registering for the event" is covered by the link to the official ticket seller (REQ-21), not by our own bookings. |
 
 ### 1.2. Data Analytics Requirement Validation
 
-Doday incorpora analítica de datos con el **componente Analytics (REQ-30)**:
+Doday includes data analytics through the **Analytics component (REQ-30)**:
 
-- **Qué registra:** cada vez que un visitante abre un evento, lo guarda en favoritos o sigue el enlace "Comprar boletas", el sistema guarda una interacción anónima (evento, tipo y fecha; sin usuario ni IP).
-- **Qué no cuenta:** la navegación del personal, y las aperturas repetidas del mismo evento en la misma sesión.
-- **Dónde se ve:** el personal consulta los resultados en el panel **Analítica** (`/analytics/`), con periodos de 7, 30 o 90 días.
-- **Hallazgos:** el panel resume en texto el hallazgo principal de cada indicador.
+- **What is recorded:** every time a visitor opens an event, saves it to favorites or follows the "Buy tickets" link, the system stores an anonymous interaction (event, type and date; no user and no IP address).
+- **What is not counted:** staff browsing, and repeated openings of the same event in the same session.
+- **Where it is shown:** staff see the results on the **Analytics** dashboard (`/analytics/`), for the last 7, 30 or 90 days.
+- **Insights:** the dashboard summarizes the main finding of each indicator in plain words.
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
 |---|---|---|---|
-| Eventos con más interés | Vistas, favoritos y clics en boletas por evento (interés = vistas + 3 × favoritos + 5 × clics) | Qué eventos atraen más al público en el periodo | Qué eventos destacar y promocionar, y con qué organizadores buscar alianzas |
-| Interés por categoría frente a la oferta | Interacciones por categoría y número de eventos publicados por categoría | Categorías con más demanda que oferta (interés por evento publicado) | Qué tipo de eventos buscar, sincronizar o aprobar en moderación |
-| Actividad por día de la semana | Fecha y hora de cada interacción | Días de la semana con más actividad | Cuándo publicar y promocionar los eventos nuevos |
-| Tasa de clic a boletas | Clics en boletas ÷ vistas de eventos | Qué tanto el detalle del evento lleva a la compra | Mejorar la información de los eventos con baja conversión |
-| Oferta próxima por semana | Fechas de los eventos publicados en las próximas 8 semanas | Semanas con poca oferta | Sincronizar Ticketmaster o buscar eventos para esas semanas |
-| Gratis frente a pagos | Campo `is_free` de los próximos eventos | Balance de la oferta para distintos presupuestos | Atraer público nuevo con más eventos gratuitos |
+| Events with the most interest | Views, favorites and ticket clicks per event (interest = views + 3 × favorites + 5 × ticket clicks) | Which events attract the most people in the period | Which events to highlight and promote, and which organizers to partner with |
+| Interest by category vs. supply | Interactions per category and number of published events per category | Categories with more demand than supply (interest per published event) | What kind of events to look for, sync or approve in moderation |
+| Activity by day of the week | Date and time of each interaction | Days of the week with the most activity | When to publish and promote new events |
+| Ticket click-through rate | Ticket clicks ÷ event views | How well the event detail leads to buying tickets | Improve the information of events with low conversion |
+| Upcoming supply per week | Dates of the events published for the next 8 weeks | Weeks with few events | Sync Ticketmaster or look for events for those weeks |
+| Free vs. paid | `is_free` field of the upcoming events | Balance of the offer for different budgets | Attract new audiences with more free events |
 
-![Panel de analítica](./images/analytics-dashboard-sprint4.png)
+![Analytics dashboard](./images/analytics-dashboard-sprint4.png)
 
-*La captura usa datos simulados generados con `python manage.py generate_demo_interactions`, para mostrar el panel con actividad. En la aplicación desplegada los indicadores se calculan con la actividad real de los visitantes.*
+*The screenshot uses simulated data generated with `python manage.py generate_demo_interactions`, to show the dashboard with activity. On the deployed application the indicators are calculated from real visitor activity.*
 
 ### 1.3. Project Requirements
 
-La especificación del Entregable 1 tenía 27 requisitos funcionales (REQ-01 a REQ-27). Durante el desarrollo se agregaron tres: REQ-28, REQ-29 y REQ-30. Los 30 quedaron implementados.
+The Deliverable 1 specification had 27 functional requirements (REQ-01 to REQ-27). Three were added during development: REQ-28, REQ-29 and REQ-30. All 30 were implemented.
 
 | Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint | Responsible Team Member |
 |---|---|---|---|---|
-| REQ-01 | The system MUST capture the user's accommodation address or geographic location on the interactive map. | Yes | 1 (geocodificación en el 3) | Sebastián Martínez |
+| REQ-01 | The system MUST capture the user's accommodation address or geographic location on the interactive map. | Yes | 1 (geocoding in 3) | Sebastián Martínez |
 | REQ-02 | The system MUST present detailed event information, including title, venue, schedule, price, full description, and organizer data. | Yes | 1 | Sebastián Martínez |
 | REQ-03 | The system MUST calculate and display estimated transit distance and travel time from the accommodation to the selected event. | Yes | 1 | Juan Felipe Martínez |
 | REQ-04 | The system COULD provide an administrative web interface to manually create custom local events. | Yes | 1 | Samuel Aguilar |
@@ -554,7 +554,7 @@ La especificación del Entregable 1 tenía 27 requisitos funcionales (REQ-01 a R
 | REQ-13 | The system MUST periodically fetch and ingest event data from external APIs (e.g., Ticketmaster, Eventbrite). | Yes (Ticketmaster) | 3 | Juan Felipe Martínez |
 | REQ-14 | The system MUST display a list view of events sorted by physical proximity distance to the accommodation or start date. | Yes | 3 | Sebastián Martínez |
 | REQ-15 | The system MUST provide a direct link to open event coordinates in external web mapping tools. | Yes | 2 | Juan Felipe Martínez |
-| REQ-16 | The system SHOULD allow authenticated or guest users to bookmark events into a temporary favorites list. | Yes (usuarios con sesión) | 2 | Samuel Aguilar |
+| REQ-16 | The system SHOULD allow authenticated or guest users to bookmark events into a temporary favorites list. | Yes (logged-in users) | 2 | Samuel Aguilar |
 | REQ-17 | The system SHOULD provide a dedicated interface panel to view and manage saved favorite events. | Yes | 2 | Samuel Aguilar |
 | REQ-18 | The system SHOULD enable users to copy direct web URLs of specific event detail pages to share externally. | Yes | 2 | Sebastián Martínez |
 | REQ-19 | The system SHOULD allow users to search events using text keywords matched against titles and descriptions. | Yes | 2 | Sebastián Martínez |
@@ -566,24 +566,24 @@ La especificación del Entregable 1 tenía 27 requisitos funcionales (REQ-01 a R
 | REQ-25 | The system COULD provide administrative workflows to approve or reject community-submitted events. | Yes | 4 | Samuel Aguilar |
 | REQ-26 | The system SHOULD validate that input accommodation addresses fall within supported city service boundaries. | Yes | 3 | Juan Felipe Martínez |
 | REQ-27 | The system COULD allow users to toggle UI layout modes between a split map/list view and a full-screen map view. | Yes | 3 | Juan Felipe Martínez |
-| REQ-28 *(nuevo)* | The system SHOULD allow authenticated users to remove events from their temporary favorites list. | Yes | 2 | Samuel Aguilar |
-| REQ-29 *(nuevo)* | The system COULD present the information of every page in a consistent, organized layout and allow users to switch the interface between English and Spanish. | Yes | 4 | Sebastián Martínez y Samuel Aguilar |
-| REQ-30 *(nuevo)* | The system SHOULD record anonymous visitor interactions with events and provide staff with an analytics dashboard to decide which events to promote. | Yes | 4 | Samuel Aguilar |
+| REQ-28 *(new)* | The system SHOULD allow authenticated users to remove events from their temporary favorites list. | Yes | 2 | Samuel Aguilar |
+| REQ-29 *(new)* | The system COULD present the information of every page in a consistent, organized layout and allow users to switch the interface between English and Spanish. | Yes | 4 | Sebastián Martínez and Samuel Aguilar |
+| REQ-30 *(new)* | The system SHOULD record anonymous visitor interactions with events and provide staff with an analytics dashboard to decide which events to promote. | Yes | 4 | Samuel Aguilar |
 
 ### 1.4. Deployment Validation
 
-La aplicación está desplegada en **AWS Academy** (instancia Amazon EC2).
+The application is deployed on **AWS Academy** (Amazon EC2 instance).
 
-- **URL de despliegue:** <!-- pegar aquí la URL o IP pública, por ejemplo http://xx.xx.xx.xx:8000 -->
-- **Captura de la aplicación desplegada:**
+- **Deployment URL:** <!-- paste the public URL or IP here, e.g. http://xx.xx.xx.xx:8000 -->
+- **Screenshot of the deployed application:**
 
-<!-- pegar aquí la captura de la aplicación abierta desde la URL pública (arrastrar la imagen al editor de la wiki) -->
+<!-- paste here a screenshot of the application opened from the public URL (drag the image into the wiki editor) -->
 
-**Limitaciones del despliegue:**
+**Deployment limitations:**
 
-- **Sesiones de AWS Academy:** el laboratorio se apaga al terminar cada sesión, así que la aplicación solo está disponible mientras el laboratorio esté encendido. La IP pública puede cambiar al reiniciarlo si no se usa una IP elástica.
-- **Base de datos:** se usa SQLite dentro de la misma instancia. Es suficiente para el MVP, pero no para varios servidores ni para mucho tráfico.
-- **Llaves de las APIs:** se configuran como variables de entorno en el servidor. La llave de Google Maps debe incluir la dirección pública del despliegue en sus restricciones de sitio web. Si no la incluye, el mapa muestra el aviso "El mapa no se pudo cargar".
+- **AWS Academy sessions:** the lab shuts down at the end of each session, so the application is only available while the lab is running. The public IP may change when the lab restarts unless an Elastic IP is used.
+- **Database:** SQLite runs on the same instance. It is enough for the MVP, but not for several servers or heavy traffic.
+- **API keys:** they are set as environment variables on the server. The Google Maps key must include the deployment's public address in its website restrictions; otherwise the map shows the "The map could not be loaded" notice.
 
 ## 2. System design
 
@@ -591,147 +591,148 @@ La aplicación está desplegada en **AWS Academy** (instancia Amazon EC2).
 
 ![Deployment Diagram (Sprint 4)](./images/deployment-diagram-sprint4.png)
 
-**Cambios respecto al Entregable 3**
+**Changes from Deliverable 3**
 
-- **Servidor:** el servidor es una instancia EC2 de AWS Academy. La distribución de Linux y el servidor web se confirman con el equipo que hizo el despliegue.
-- **Componente Analytics:** se agrega la app `analytics`, con la tabla `EventInteraction` en la misma base SQLite.
-- **Internacionalización:** se agrega el catálogo `locale/es`, con `LocaleMiddleware`, el selector EN / ES y el formato de números colombiano.
-- **Proveedores externos:** no cambian (OpenRouteService, Ticketmaster, Google Maps JavaScript API y Leaflet con teselas de Esri).
+- **Server:** the server is an AWS Academy EC2 instance. The Linux distribution and web server are to be confirmed with the team member who deployed it.
+- **Analytics component:** the `analytics` app is added, with the `EventInteraction` table in the same SQLite database.
+- **Internationalization:** the `locale/es` catalog is added, with `LocaleMiddleware`, the EN / ES switcher and Colombian number formatting.
+- **External providers:** unchanged (OpenRouteService, Ticketmaster, Google Maps JavaScript API, and Leaflet with Esri tiles).
 
 ### 2.2. Implementation View
 
 ![Component Diagram (Sprint 4)](./images/component-diagram-sprint4.png)
 
-**Cambios respecto al Entregable 3**
+**Changes from Deliverable 3**
 
-- **REQ-24 y REQ-25:** van en Events, con el formulario público "Proponer un evento" y la pantalla de moderación.
-- **REQ-29:** también va en Events, porque ahí viven la plantilla base, los estilos y el catálogo de idiomas.
-- **Componente Analytics:** es nuevo y ofrece REQ-30. Tiene dos dependencias nuevas: Events → Analytics, porque Events registra las vistas, los favoritos y los clics, y Analytics → Events, porque el panel lee los eventos y las categorías.
-- **Solo eventos aprobados:** Search, Navigation y Analytics muestran únicamente eventos aprobados, mediante `Event.objects.published()`.
+- **Dependencies between requirements:** the dashed arrows now go directly from each requirement to the requirement it depends on (for example, REQ-08 and REQ-14 depend on REQ-01, and REQ-30 depends on REQ-02, REQ-16 and REQ-21).
+- **REQ-24 and REQ-25:** belong to Events, with the public "Propose an event" form and the moderation screen.
+- **REQ-29:** also belongs to Events, because the base template, the styles and the translation catalog live there.
+- **Analytics component:** new; it provides REQ-30.
+- **Only approved events:** Search, Navigation and Analytics only show approved events, through `Event.objects.published()`.
 
 ### 2.3. Data Model
 
 ![Data Model (Sprint 4)](./images/data-model-sprint4.png)
 
-**Cambios respecto al Entregable 3**
+**Changes from Deliverable 3**
 
-- **`Event`:** se agregan `status` (pending / approved / rejected, por defecto approved), `submitter_name` y `submitter_email` (REQ-24, REQ-25).
-- **`Category`:** se agregan `name_en` y `name_es` (REQ-29). Las categorías conocidas se llenan solas, incluidas las que ya existían, mediante la migración `0004`.
-- **`EventInteraction` (REQ-30):** es una tabla nueva, con FK a `Event`, tipo de interacción y fecha. No guarda datos personales.
+- **`Event`:** adds `status` (pending / approved / rejected, approved by default), `submitter_name` and `submitter_email` (REQ-24, REQ-25).
+- **`Category`:** adds `name_en` and `name_es` (REQ-29). Known categories are filled in automatically, including the existing ones, through migration `0004`.
+- **`EventInteraction` (REQ-30):** a new table, with a foreign key to `Event`, the interaction type and the date. It stores no personal data.
 
 ## 3. Usability analysis
 
-Hicimos tres actividades de validación de usabilidad:
+We carried out three usability validation activities:
 
-1. **Evaluación heurística con las 10 heurísticas de Nielsen** ([hoja de evaluación](https://docs.google.com/spreadsheets/d/1TDkKvTTqSL3f4c8Gp99jQ1FBGy9xv1wI/edit?usp=sharing&ouid=100604229554280686394&rtpof=true&sd=true)). La autoevaluación dio un promedio de **4,1 / 5**. La evaluación cruzada con el equipo Parqueando Ando dio **4,8 / 5**. Las notas más bajas fueron diseño estético (2), lenguaje del usuario (3) y visibilidad del estado del sistema (3).
-2. **Retroalimentación de la profesora en el Sprint Review 3:** la interfaz mezclaba inglés y español.
-3. **Pruebas internas en los computadores de cada integrante:** por ejemplo, el mapa no cargaba en el equipo de un compañero por una restricción de la llave de Google.
+1. **Heuristic evaluation with Nielsen's 10 heuristics** ([evaluation sheet](https://docs.google.com/spreadsheets/d/1TDkKvTTqSL3f4c8Gp99jQ1FBGy9xv1wI/edit?usp=sharing&ouid=100604229554280686394&rtpof=true&sd=true)). The self-evaluation averaged **4.1 / 5**. The cross-evaluation with team Parqueando Ando averaged **4.8 / 5**. The lowest scores were aesthetic design (2), user language (3) and visibility of system status (3).
+2. **Feedback from the professor at Sprint Review 3:** the interface mixed English and Spanish.
+3. **Internal testing on each team member's computer:** for example, the map did not load on a teammate's computer because of a restriction on the Google key.
 
 | Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
 |---|---|---|
-| La interfaz mezclaba inglés y español (heurística "lenguaje del usuario": 3; señalado también por la profesora). | High | REQ-29: toda la interfaz en un solo idioma a la vez, con selector EN / ES y detección del idioma del navegador. Las insignias, los formularios, los mensajes y las categorías también se traducen. |
-| Diseño estético básico: botones de tamaños distintos, colores sin criterio y formularios sin estilo (heurística "diseño estético": 2). | High | REQ-29: paleta de la marca, un solo tamaño de botón con una acción principal por pantalla, formularios en tarjetas, enlaces con el color de la marca y un estilo único para los avisos. |
-| Precios difíciles de leer, por ejemplo "$85000.00" (heurística "consistencia y estándares"). | Medium | Precios en pesos sin decimales y con separador de miles: "$85,000" en inglés y "$85.000" en español. |
-| Poca visibilidad del estado del sistema: casi solo texto, sin confirmaciones (heurística: 3). | Medium | Mensajes de confirmación (propuesta recibida, evento aprobado o rechazado), "¡Enlace copiado!", contador de propuestas pendientes, insignias de estado y avisos que explican por qué un filtro no aplica. |
-| Cuando Google rechazaba la llave, el mapa quedaba como una caja gris sin explicación. | Medium | El mapa muestra un aviso claro con enlace al listado de eventos, y el detalle técnico queda en la consola del navegador. |
-| Los errores de un formulario aparecían junto al campo equivocado, y se veía jerga interna ("REQ-09", "RF1", nombres de variables de entorno). | Medium | Cada error sale debajo de su propio campo y se quitaron los textos técnicos de la interfaz. |
-| Eliminar un evento no ofrecía una salida clara (heurísticas "control y libertad" y "prevención de errores"). | Low | Página de confirmación con botón rojo de eliminar y botón Cancelar. Las acciones de moderación solo se ejecutan con un envío explícito. |
+| The interface mixed English and Spanish ("user language" heuristic: 3; also pointed out by the professor). | High | REQ-29: the whole interface uses one language at a time, with an EN / ES switcher and browser language detection. Badges, forms, messages and categories are translated too. |
+| Basic aesthetic design: buttons of different sizes, inconsistent colors and unstyled forms ("aesthetic design" heuristic: 2). | High | REQ-29: brand color palette, one button size with a single primary action per screen, forms in cards, links in the brand color and a single style for notices. |
+| Prices were hard to read, e.g. "$85000.00" ("consistency and standards" heuristic). | Medium | Prices in Colombian pesos without decimals and with a thousands separator: "$85,000" in English and "$85.000" in Spanish. |
+| Low visibility of system status: mostly plain text, no confirmations (heuristic: 3). | Medium | Confirmation messages (proposal received, event approved or rejected), "Link copied!", a counter of pending proposals, status badges, and notices explaining why a filter does not apply. |
+| When Google rejected the key, the map showed a grey box with no explanation. | Medium | The map shows a clear notice with a link to the event list, and the technical details go to the browser console. |
+| Form errors appeared next to the wrong field, and internal jargon was visible ("REQ-09", "RF1", environment variable names). | Medium | Each error appears under its own field, and technical text was removed from the interface. |
+| Deleting an event did not offer a clear way out ("user control and freedom" and "error prevention" heuristics). | Low | A confirmation page with a red delete button and a Cancel button. Moderation actions only run after an explicit submit. |
 
 ## 4. Repository
 
-- **Repositorio:** https://github.com/JANATAROTO/Doday-Project
-- **Commits por integrante** (en todas las ramas): Sebastián Martínez 20, Samuel Aguilar 18, Juan Felipe Martínez 8.
-- **Mensajes de commit:** indican el requisito que desarrollan (por ejemplo "REQ-24/REQ-25: …", "REQ-30: …").
-- **Flujo de trabajo:** cada requisito se desarrolla en una rama `feature/...` y entra a `main` mediante Pull Request.
-- **README:** incluye las librerías, los comandos para instalarlas y los comandos para correr el programa:
+- **Repository:** https://github.com/JANATAROTO/Doday-Project
+- **Commits per team member** (across all branches): Sebastián Martínez 20, Samuel Aguilar 18, Juan Felipe Martínez 8.
+- **Commit messages:** they state the requirement being developed (for example "REQ-24/REQ-25: …", "REQ-30: …").
+- **Workflow:** each requirement is developed on a `feature/...` branch and merged into `main` through a Pull Request.
+- **README:** it lists the libraries, the commands to install them and the commands to run the program:
 
 ```
 git clone https://github.com/JANATAROTO/Doday-Project.git
 cd Doday-Project
 python -m venv venv
 venv\Scripts\activate          # Linux/macOS: source venv/bin/activate
-pip install -r requirements.txt   # Django 6.0.* y requests 2.32.* (Python 3.12 o superior)
+pip install -r requirements.txt   # Django 6.0.* and requests 2.32.* (Python 3.12 or later)
 python manage.py migrate
-python manage.py seed_events                                   # eventos de ejemplo
-python manage.py sync_external_events --city "Medellín" --size 50   # opcional, requiere TICKETMASTER_API_KEY
+python manage.py seed_events                                   # sample events
+python manage.py sync_external_events --city "Medellín" --size 50   # optional, needs TICKETMASTER_API_KEY
 python manage.py runserver
-python manage.py test                                           # 126 pruebas
+python manage.py test                                           # 126 tests
 ```
 
-- **Variables de entorno opcionales:** `GOOGLE_MAPS_API_KEY`, `ORS_API_KEY`, `TICKETMASTER_API_KEY`, `ACCOMMODATION_ALLOWED_BOUNDS`, `DJANGO_SECRET_KEY` y `DJANGO_DEBUG`. La descripción de cada una está en el README.
+- **Optional environment variables:** `GOOGLE_MAPS_API_KEY`, `ORS_API_KEY`, `TICKETMASTER_API_KEY`, `ACCOMMODATION_ALLOWED_BOUNDS`, `DJANGO_SECRET_KEY` and `DJANGO_DEBUG`. Each one is described in the README.
 
 ## 5. Executive Project Infographic
 
-![Infografía ejecutiva de Doday](./images/infographic-doday.png)
+![Doday executive infographic](./images/infographic-doday.png)
 
 ## 6. Limitations and Future Work
 
-**Limitaciones técnicas**
+**Technical limitations**
 
-- **SQLite en una sola instancia de AWS Academy:** es suficiente para el MVP, pero no escala a mucho tráfico y depende de que el laboratorio esté encendido.
-- **APIs externas:** la ruta, la geocodificación y el mapa dependen de OpenRouteService y Google Maps, de sus cuotas gratuitas y de que las llaves estén bien configuradas.
-- **Ruta en carro:** el cálculo de la ruta usa el perfil de carro de OpenRouteService, no transporte público.
+- **SQLite on a single AWS Academy instance:** enough for the MVP, but it does not scale to heavy traffic and depends on the lab being running.
+- **External APIs:** the route, geocoding and map depend on OpenRouteService and Google Maps, on their free quotas, and on the keys being configured correctly.
+- **Driving routes:** the route uses OpenRouteService's driving profile, not public transport.
 
-**Limitaciones funcionales**
+**Functional limitations**
 
-- **Favoritos en la sesión:** se guardan en la sesión del navegador, así que no se conservan entre dispositivos.
-- **Contenido de los eventos:** los títulos y las descripciones no se traducen. Se muestran en el idioma en que se publicaron.
-- **Proponentes sin aviso:** quien propone un evento no recibe una notificación cuando se aprueba o se rechaza.
-- **Analítica sin exportación:** la analítica solo la ve el personal y no se puede exportar.
+- **Favorites in the session:** they are stored in the browser session, so they are not kept across devices.
+- **Event content:** titles and descriptions are not translated; they are shown in the language they were published in.
+- **No notice for proposers:** whoever proposes an event is not notified when it is approved or rejected.
+- **Analytics without export:** only staff can see the analytics, and it cannot be exported.
 
-**Funcionalidades planeadas que no se completaron** (del Product Vision Board y del Entregable 1)
+**Planned features that were not completed** (from the Product Vision Board and Deliverable 1)
 
-- **Sincronización con el calendario:** no se implementó.
-- **Notificaciones de eventos próximos:** no se implementaron.
-- **Mapas sin conexión:** no se implementaron.
-- **Filtros por estado de ánimo o intereses:** no se implementaron.
-- **Eventbrite:** solo se integró Ticketmaster.
-- **Reservas, QR y descuentos:** las reservas, los códigos QR y los descuentos estaban marcados como *Won't*.
+- **Calendar sync:** not implemented.
+- **Notifications about upcoming events:** not implemented.
+- **Offline maps:** not implemented.
+- **Mood or interest filters:** not implemented.
+- **Eventbrite:** only Ticketmaster was integrated.
+- **Bookings, QR codes and discounts:** these were marked as *Won't*.
 
-**Mejoras futuras**
+**Future enhancements**
 
-- **Base de datos y despliegue:** PostgreSQL con PostGIS para búsquedas geográficas más rápidas, y un despliegue permanente con dominio y HTTPS.
-- **Notificaciones:** por correo o push para eventos guardados y para avisar a quien propone un evento.
-- **Recomendaciones:** recomendaciones personalizadas con los datos de la analítica, por ejemplo categorías con más interés.
-- **Transporte público:** rutas en transporte público (metro y buses de Medellín).
-- **App instalable:** aplicación instalable (PWA) con uso sin conexión.
+- **Database and deployment:** PostgreSQL with PostGIS for faster geographic searches, and a permanent deployment with a domain and HTTPS.
+- **Notifications:** email or push notifications for saved events and to notify proposers.
+- **Recommendations:** personalized recommendations based on the analytics data, such as the categories with the most interest.
+- **Public transport:** routes by public transport (Medellín's metro and buses).
+- **Installable app:** an installable application (PWA) with offline use.
 
 ## 7. Project Management
 
 ### 7.1. Backlog
 
-El backlog del producto se gestiona en el tablero del proyecto en GitHub. Incluye los 30 requisitos con criterio de aceptación, estado, prioridad, sprint, responsable e issue asociado:
+The product backlog is managed on the project's GitHub board. It includes the 30 requirements with acceptance criteria, status, priority, sprint, responsible member and linked issue:
 
 https://github.com/users/JANATAROTO/projects/2/views/1
 
-Estado al cierre del Sprint 4: los 30 requisitos están en **Done**. Los issues de REQ-24 (#38), REQ-25 (#39) y REQ-30 (#43) se cerraron con los Pull Requests #42 y #44.
+Status at the end of Sprint 4: all 30 requirements are **Done**. The issues for REQ-24 (#38), REQ-25 (#39) and REQ-30 (#43) were closed by Pull Requests #42 and #44.
 
 ### 7.2. Weekly Meetings
 
-Reportes semanales de cada integrante (qué hizo, qué va a hacer y qué obstáculos tiene): https://github.com/JANATAROTO/Doday-Project/wiki/Weeklies
+Weekly reports from each team member (what they did, what they will do and what obstacles they have): https://github.com/JANATAROTO/Doday-Project/wiki/Weeklies
 
-Evidencia de las reuniones del Sprint 4, incluidas las reuniones con el Product Owner: <!-- pegar aquí los enlaces o capturas -->
+Evidence of the Sprint 4 meetings, including the meetings with the Product Owner: <!-- paste the links or screenshots here -->
 
 ### 7.3. Retrospective
 
-<!-- Completar en equipo después del Sprint Review 4 (10/11). -->
+<!-- To be completed by the team after Sprint Review 4 (Nov 10). -->
 
-- **¿Qué debemos seguir haciendo (buenas prácticas)?**
-  - <!-- completar -->
-- **¿Qué debemos empezar a hacer (mejoras al proceso)?**
-  - <!-- completar -->
-- **¿Qué debemos dejar de hacer (problemas y cuellos de botella)?**
-  - <!-- completar -->
+- **What should we continue to do (best practices)?**
+  - <!-- complete -->
+- **What should we start doing (process improvements)?**
+  - <!-- complete -->
+- **What should we stop doing (process problems and bottlenecks)?**
+  - <!-- complete -->
 
 ## 8. Sprint Review
 
-Se realiza en clase el 10/11. Consiste en el pitch de un integrante (distinto a los de los reviews anteriores) y la demostración, por integrante, de los requisitos de mayor valor sobre la aplicación desplegada:
+It takes place in class on November 10. It consists of a pitch by one team member (different from previous reviews) and a demo, by team member, of the most valuable requirements on the deployed application:
 
-- **Propuestas de la comunidad y moderación (REQ-24, REQ-25):** una propuesta pasa de "pendiente" a publicada.
+- **Community proposals and moderation (REQ-24, REQ-25):** a proposal goes from "pending" to published.
 
-![Propuesta recibida](./images/proposal-received-sprint4.png)
+![Proposal received](./images/proposal-received-sprint4.png)
 
-![Moderación](./images/moderation-sprint4.png)
+![Moderation](./images/moderation-sprint4.png)
 
-- **Panel de analítica (REQ-30):** ver la sección 1.2.
-- **Interfaz bilingüe y estandarizada (REQ-29):** cambio de idioma en vivo con el selector EN / ES.
+- **Analytics dashboard (REQ-30):** see section 1.2.
+- **Organized, bilingual interface (REQ-29):** live language change with the EN / ES switcher.
