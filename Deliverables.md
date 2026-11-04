@@ -574,15 +574,19 @@ The Deliverable 1 specification had 27 functional requirements (REQ-01 to REQ-27
 
 The application is deployed on **AWS Academy** (Amazon EC2 instance).
 
-- **Deployment URL:** <!-- paste the public URL or IP here, e.g. http://xx.xx.xx.xx:8000 -->
-- **Screenshot of the deployed application:**
+- **Deployment URL:** http://54.90.186.87:8000
+- **Version deployed:** the final version of `main`. The server answers with the English / Spanish switcher, the "Propose an event" page (`/submit/`), and the Analytics (`/analytics/`) and Moderation (`/moderation/`) pages, which ask staff to log in.
+- **Server:** Django development server (`runserver`, `WSGIServer/0.2`) on Python 3.12.14, listening on port 8000.
+- **Screenshot of the deployed application** (page served by http://54.90.186.87:8000 on November 4, 2026):
 
-<!-- paste here a screenshot of the application opened from the public URL (drag the image into the wiki editor) -->
+![Deployed application](./images/deployed-app-sprint4.png)
 
 **Deployment limitations:**
 
 - **AWS Academy sessions:** the lab shuts down at the end of each session, so the application is only available while the lab is running. The public IP may change when the lab restarts unless an Elastic IP is used.
 - **Database:** SQLite runs on the same instance. It is enough for the MVP, but not for several servers or heavy traffic.
+- **Development server over HTTP:** the app runs with Django's `runserver` on port 8000 and without HTTPS. It is enough for the course demo; a production deployment would use Gunicorn behind Nginx with a TLS certificate.
+- **Allowed hosts:** the public IP must be listed in `DJANGO_ALLOWED_HOSTS` (environment variable or `api_key.env`); if the IP changes, it has to be updated there.
 - **API keys:** they are set as environment variables on the server. The Google Maps key must include the deployment's public address in its website restrictions; otherwise the map shows the "The map could not be loaded" notice.
 
 ## 2. System design
@@ -593,7 +597,7 @@ The application is deployed on **AWS Academy** (Amazon EC2 instance).
 
 **Changes from Deliverable 3**
 
-- **Server:** the server is an AWS Academy EC2 instance. The Linux distribution and web server are to be confirmed with the team member who deployed it.
+- **Server:** the server is an AWS Academy EC2 instance (54.90.186.87) running Django's development server on port 8000 with Python 3.12.14. The allowed hosts are now configured with `DJANGO_ALLOWED_HOSTS`.
 - **Analytics component:** the `analytics` app is added, with the `EventInteraction` table in the same SQLite database.
 - **Internationalization:** the `locale/es` catalog is added, with `LocaleMiddleware`, the EN / ES switcher and Colombian number formatting.
 - **External providers:** unchanged (OpenRouteService, Ticketmaster, Google Maps JavaScript API, and Leaflet with Esri tiles).
