@@ -93,3 +93,20 @@
 | **Samuel Aguilar**| Presented my requirements (REQ-9, REQ-10 and REQ-28) in the Sprint 3 Review. Completed the Deliverable 3 documentation in the wiki with updated diagrams. Planned Sprint 4: reviewed the backlog, took REQ-24 (Community Event Submission) and REQ-25 (Admin Submission Moderation) | None at the moment. The Sprint 3 work was integrated without complications and the Sprint 4 scope is clear. | Start Sprint 4 development on 21/10: add the approval status to events with its migration and build the public event submission form (REQ-24), then test it on 23/10. Next week (26/10 - 01/11) integrate REQ-24 into main and build the moderation workflow for administrators (REQ-25). Update the README and diagrams so they match the final code. |
 | **Sebastian Martinez** |  | ||
 | **Juan Felipe Martinez** |Successfully presented Sprint 3 deliverables (REQ-13, REQ-26, REQ-27) during the Sprint Review. Verified the stability of the external API synchronization and boundary validation modules within the main branch. Participated in the Sprint 4 backlog review and planning sessions. | None. The integration of the Sprint 3 features was completed successfully without any blocking issues.|Focus on UI/UX refinements and addressing the project's non-functional requirements for Sprint 4. Planned activities include improving the visual layout and aesthetics, ensuring consistent frontend responsiveness, optimizing overall system performance, and polishing the interface to meet our usability standards.|
+
+# Weekly Report 14 (19/10 - 25/10)
+
+| Integrante | What work did you complete last week? (19/10 - 25/10) | Are you facing any problem or issues? (19/10 - 25/10) | What have you planned for this week? (26/10 - 01/11) |
+|---|---|---|---|
+| **Samuel Aguilar**| Designed my Sprint 4 requirements, REQ-24 (Community Event Submission) and REQ-25 (Admin Submission Moderation): an approval status for events (pending, approved, rejected), a public proposal form that asks for the proposer's contact details, and a moderation flow for the staff. Reviewed the results of the heuristic UX evaluation (self-evaluation average 4.1) to plan the interface improvements: mixed languages, basic aesthetics and hard-to-read prices. | Development of REQ-24 started later than planned, so it was not ready for the integration on 27/10 and was moved to the next week. | Implement REQ-24 and REQ-25 with their automated tests, and work with Sebastián on the interface improvements from the UX evaluation (REQ-29). |
+| **Sebastian Martinez** |  | ||
+| **Juan Felipe Martinez** | | ||
+
+# Weekly Report 15 (26/10 - 01/11)
+
+| Integrante | What work did you complete last week? (26/10 - 01/11) | Are you facing any problem or issues? (26/10 - 01/11) | What have you planned for this week? (02/11 - 08/11) |
+|---|---|---|---|
+| **Samuel Aguilar**| Audited every page of the application with Sebastián for the UI standardization (REQ-29) and defined the changes: one button size with a single primary action per screen, forms in cards, prices in Colombian pesos, and one language at a time with an English/Spanish switcher, as the professor suggested. Reviewed the Deliverable 4 template and planned its sections, including the data analytics requirement. | REQ-24 and REQ-25 are still pending and the schedule before the final delivery is tight, so the integration of my requirements was moved to the first days of this week. | Integrate the bilingual interface (REQ-29), implement and integrate REQ-24, REQ-25 and the new analytics dashboard (REQ-30) with tests, update the diagrams, write Deliverable 4 in the wiki with the executive infographic, and prepare the Sprint Review demo. |
+| **Sebastian Martinez** |  | ||
+| **Juan Felipe Martinez** | | ||
+
